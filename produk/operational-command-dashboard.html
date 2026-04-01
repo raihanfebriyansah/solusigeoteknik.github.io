@@ -1,0 +1,525 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Operational Command Dashboard | Fortuna Argatech</title>
+    <meta name="description" content="ARGA VISION adalah platform command center untuk visualisasi data monitoring real-time dengan fitur alert threshold, status perangkat, dan workflow eskalasi insiden." />
+    <link rel="canonical" href="https://argatech.com/produk/operational-command-dashboard.html" />
+    <meta name="robots" content="index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1" />
+    
+    <!-- Theme & App Config -->
+    <meta name="theme-color" content="#0284c7" />
+    <meta name="msapplication-TileColor" content="#0284c7" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+    <meta name="apple-mobile-web-app-title" content="Fortuna Argatech" />
+    
+    <!-- Favicon & App Icons -->
+    <link rel="icon" href="../assets/icons/favicon.ico" sizes="any" />
+    <link rel="icon" type="image/png" sizes="32x32" href="../assets/icons/favicon-32x32.png" />
+    <link rel="icon" type="image/png" sizes="16x16" href="../assets/icons/favicon-16x16.png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="../assets/icons/apple-touch-icon.png" />
+    <link rel="manifest" href="../assets/icons/site.webmanifest" />
+    
+    <!-- Open Graph -->
+    <meta property="og:type" content="product" />
+    <meta property="og:locale" content="id_ID" />
+    <meta property="og:site_name" content="Fortuna Argatech" />
+    <meta property="og:title" content="Operational Command Dashboard | Fortuna Argatech" />
+    <meta property="og:description" content="ARGA VISION adalah platform command center untuk visualisasi data monitoring real-time dengan fitur alert threshold, status perangkat, dan workflow eskalasi insiden." />
+    <meta property="og:url" content="https://argatech.com/produk/operational-command-dashboard.html" />
+    <meta property="og:image" content="https://argatech.com/assets/images/products/arga-vision.svg" />
+    
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:site" content="@fortunaargatech" />
+    <meta name="twitter:title" content="Operational Command Dashboard | Fortuna Argatech" />
+    <meta name="twitter:description" content="ARGA VISION adalah platform command center untuk visualisasi data monitoring real-time dengan fitur alert threshold, status perangkat, dan workflow eskalasi insiden." />
+    <meta name="twitter:image" content="https://argatech.com/assets/images/products/arga-vision.svg" />
+    
+    <!-- Preconnect & Preload -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" />
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="../assets/css/app.css" />
+    
+    <!-- DNS Prefetch for potential external resources -->
+    <link rel="dns-prefetch" href="https://www.google-analytics.com" />
+  </head>
+  <body class="bg-slate-50 text-slate-900 antialiased">
+    <a href="#main-content" class="sr-only focus:not-sr-only focus:absolute focus:left-4 focus:top-4 focus:z-100 focus:rounded-md focus:bg-white focus:px-4 focus:py-2 focus:text-sm focus:font-semibold focus:text-brand-700">Langsung ke konten</a>
+
+    
+<header class="sticky top-0 z-50 border-b border-slate-200/80 bg-white/90 backdrop-blur-lg" data-site-header>
+  <div class="mx-auto flex w-full max-w-7xl items-center justify-between px-5 py-4 lg:px-8">
+    <a href="../index.html" class="flex items-center gap-3">
+      <img src="../assets/icons/logo-512x512.png" alt="Fortuna Argatech" class="h-10 w-10 rounded-xl object-contain" width="40" height="40" />
+      <div>
+        <p class="font-display text-sm tracking-[0.14em] text-slate-500">INDUSTRIAL INTELLIGENCE</p>
+        <p class="text-base font-semibold text-slate-900">Fortuna Argatech</p>
+      </div>
+    </a>
+
+    <nav class="hidden items-center gap-1 lg:flex" aria-label="Main navigation">
+      <a href="../index.html" class="rounded-full px-4 py-2 text-sm font-semibold transition-colors text-slate-600 hover:text-brand-700 hover:bg-slate-100">Beranda</a>
+<a href="../produk.html" class="rounded-full px-4 py-2 text-sm font-semibold transition-colors text-slate-600 hover:text-brand-700 hover:bg-slate-100">Produk</a>
+<a href="../solusi.html" class="rounded-full px-4 py-2 text-sm font-semibold transition-colors text-slate-600 hover:text-brand-700 hover:bg-slate-100">Solusi</a>
+<a href="../studi-kasus.html" class="rounded-full px-4 py-2 text-sm font-semibold transition-colors text-slate-600 hover:text-brand-700 hover:bg-slate-100">Kasus</a>
+<a href="../berita.html" class="rounded-full px-4 py-2 text-sm font-semibold transition-colors text-slate-600 hover:text-brand-700 hover:bg-slate-100">Berita</a>
+<a href="../dukungan.html" class="rounded-full px-4 py-2 text-sm font-semibold transition-colors text-slate-600 hover:text-brand-700 hover:bg-slate-100">Dukungan</a>
+<a href="../tentang-kami.html" class="rounded-full px-4 py-2 text-sm font-semibold transition-colors text-slate-600 hover:text-brand-700 hover:bg-slate-100">Tentang</a>
+<a href="../kontak.html" class="rounded-full px-4 py-2 text-sm font-semibold transition-colors text-slate-600 hover:text-brand-700 hover:bg-slate-100">Kontak</a>
+    </nav>
+
+    <a href="../kontak.html" class="hidden rounded-full border border-brand-700 px-4 py-2 text-sm font-semibold text-brand-700 transition-colors hover:bg-brand-700 hover:text-white lg:inline-flex">Konsultasi</a>
+
+    <button type="button" class="inline-flex h-11 w-11 items-center justify-center rounded-xl border border-slate-200 text-slate-700 lg:hidden" data-mobile-toggle aria-expanded="false" aria-controls="mobile-nav" aria-label="Buka navigasi">
+      <span class="sr-only">Buka navigasi</span>
+      <svg viewBox="0 0 24 24" class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round">
+        <path d="M4 7h16M4 12h16M4 17h16" />
+      </svg>
+    </button>
+  </div>
+
+  <div id="mobile-nav" class="hidden border-t border-slate-200 bg-white lg:hidden" data-mobile-nav>
+    <div class="mx-auto grid w-full max-w-7xl gap-1 px-5 py-4">
+      <a href="../index.html" class="rounded-xl px-4 py-3 text-sm font-semibold text-slate-700 hover:bg-slate-100 hover:text-brand-700">Beranda</a>
+<a href="../produk.html" class="rounded-xl px-4 py-3 text-sm font-semibold text-slate-700 hover:bg-slate-100 hover:text-brand-700">Produk</a>
+<a href="../solusi.html" class="rounded-xl px-4 py-3 text-sm font-semibold text-slate-700 hover:bg-slate-100 hover:text-brand-700">Solusi</a>
+<a href="../studi-kasus.html" class="rounded-xl px-4 py-3 text-sm font-semibold text-slate-700 hover:bg-slate-100 hover:text-brand-700">Kasus</a>
+<a href="../berita.html" class="rounded-xl px-4 py-3 text-sm font-semibold text-slate-700 hover:bg-slate-100 hover:text-brand-700">Berita</a>
+<a href="../dukungan.html" class="rounded-xl px-4 py-3 text-sm font-semibold text-slate-700 hover:bg-slate-100 hover:text-brand-700">Dukungan</a>
+<a href="../tentang-kami.html" class="rounded-xl px-4 py-3 text-sm font-semibold text-slate-700 hover:bg-slate-100 hover:text-brand-700">Tentang</a>
+<a href="../kontak.html" class="rounded-xl px-4 py-3 text-sm font-semibold text-slate-700 hover:bg-slate-100 hover:text-brand-700">Kontak</a>
+      <a href="../kontak.html" class="mt-2 inline-flex items-center justify-center rounded-xl bg-brand-700 px-4 py-3 text-sm font-semibold text-white">Hubungi Tim</a>
+    </div>
+  </div>
+</header>
+
+    <main id="main-content"><!-- Hero Section -->
+<section class="relative overflow-hidden bg-gradient-hero">
+  <div class="pointer-events-none absolute inset-0">
+    <div class="absolute -right-32 -top-32 h-80 w-80 rounded-full bg-brand-200/50 blur-3xl"></div>
+    <div class="absolute bottom-0 left-1/4 h-64 w-64 rounded-full bg-accent-200/30 blur-3xl"></div>
+    <div class="absolute inset-0 bg-grid opacity-30"></div>
+  </div>
+
+  <div class="relative mx-auto w-full max-w-7xl px-5 py-16 lg:px-8 lg:py-20">
+    <nav class="flex flex-wrap items-center gap-2 text-sm" aria-label="Breadcrumb"><a href="../index.html" class="text-slate-500 hover:text-brand-700 transition-colors">Beranda</a><span class="text-slate-400">/</span><a href="../produk.html" class="text-slate-500 hover:text-brand-700 transition-colors">Produk</a><span class="text-slate-400">/</span><span class="text-slate-900">Operational Command Dashboard</span></nav>
+
+    <div class="mt-10 grid gap-10 lg:grid-cols-2 lg:items-start">
+      <!-- Product Gallery -->
+      <div class="relative" data-reveal>
+        <div class="aspect-square overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-lg">
+          <img 
+            src="../assets/images/products/arga-vision.svg" 
+            alt="Operational Command Dashboard" 
+            class="h-full w-full object-contain p-8"
+            loading="eager"
+            onerror="this.src='/assets/images/product-placeholder.svg'"
+          />
+        </div>
+        <!-- Thumbnail Gallery -->
+        <div class="mt-4 grid grid-cols-4 gap-3">
+          
+<button type="button" class="aspect-square overflow-hidden rounded-lg border border-slate-200 bg-white hover:border-brand-300" data-gallery-thumb="0">
+  <img src="../assets/images/products/arga-vision.svg" alt="Operational Command Dashboard 1" class="h-full w-full object-contain p-2" loading="lazy" onerror="this.src='/assets/images/product-placeholder.svg'" />
+</button>
+
+<button type="button" class="aspect-square overflow-hidden rounded-lg border border-slate-200 bg-white hover:border-brand-300" data-gallery-thumb="1">
+  <img src="../assets/images/products/arga-vision.svg" alt="Operational Command Dashboard 2" class="h-full w-full object-contain p-2" loading="lazy" onerror="this.src='/assets/images/product-placeholder.svg'" />
+</button>
+        </div>
+        <!-- Badges -->
+        <div class="absolute left-4 top-4 flex flex-col gap-2">
+          <span class="badge badge-brand">ARGA VISION</span>
+          <span class="badge badge-warning">Available</span>
+        </div>
+      </div>
+
+      <!-- Product Info -->
+      <div>
+        <div class="flex items-center gap-2">
+          <span class="badge badge-outline">Software & Platform</span>
+        </div>
+        
+        <h1 class="mt-4 font-display text-3xl font-bold leading-tight text-slate-950 lg:text-4xl" data-reveal>
+          Operational Command Dashboard
+        </h1>
+        
+        <p class="mt-2 text-lg text-slate-600" data-reveal>Dashboard pemantauan real-time dengan alert intelligence</p>
+        
+        <p class="mt-6 text-base leading-7 text-slate-600" data-reveal>
+          ARGA VISION adalah platform command center untuk visualisasi data monitoring real-time dengan fitur alert threshold, status perangkat, dan workflow eskalasi insiden.
+        </p>
+
+        <!-- Key Features -->
+        <div class="mt-8" data-reveal>
+          <h3 class="text-sm font-semibold uppercase tracking-wider text-slate-500">Fitur Utama</h3>
+          <ul class="mt-4 grid gap-3">
+            
+<li class="flex items-start gap-3">
+  <svg class="mt-0.5 h-5 w-5 shrink-0 text-brand-600" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+    <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/>
+  </svg>
+  <span class="text-sm text-slate-700">Real-time dashboard dengan customizable widgets</span>
+</li>
+
+<li class="flex items-start gap-3">
+  <svg class="mt-0.5 h-5 w-5 shrink-0 text-brand-600" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+    <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/>
+  </svg>
+  <span class="text-sm text-slate-700">Multi-level alert threshold dan eskalasi</span>
+</li>
+
+<li class="flex items-start gap-3">
+  <svg class="mt-0.5 h-5 w-5 shrink-0 text-brand-600" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+    <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/>
+  </svg>
+  <span class="text-sm text-slate-700">Role-based access control (RBAC)</span>
+</li>
+
+<li class="flex items-start gap-3">
+  <svg class="mt-0.5 h-5 w-5 shrink-0 text-brand-600" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+    <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/>
+  </svg>
+  <span class="text-sm text-slate-700">Mobile responsive dan PWA support</span>
+</li>
+
+<li class="flex items-start gap-3">
+  <svg class="mt-0.5 h-5 w-5 shrink-0 text-brand-600" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+    <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/>
+  </svg>
+  <span class="text-sm text-slate-700">API integration untuk sistem enterprise</span>
+</li>
+          </ul>
+        </div>
+
+        <!-- Price & CTA -->
+        <div class="mt-8 rounded-xl border border-slate-200 bg-slate-50 p-6" data-reveal>
+          <div class="flex items-center justify-between">
+            <div>
+              <p class="text-sm text-slate-500">Harga</p>
+              <p class="text-2xl font-bold text-slate-900">Subscription based</p>
+            </div>
+            <div class="flex gap-3">
+              <a href="../kontak.html?product=ARGA VISION" class="btn btn-primary">Request Quotation</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Quick Contact -->
+        <div class="mt-6 flex flex-wrap items-center gap-4 text-sm" data-reveal>
+          <a href="mailto:sales@argatech.com?subject=Inquiry: Operational Command Dashboard" class="flex items-center gap-2 text-slate-600 hover:text-brand-700">
+            <svg class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/>
+            </svg>
+            Email Inquiry
+          </a>
+          <a href="tel:+622189462619" class="flex items-center gap-2 text-slate-600 hover:text-brand-700">
+            <svg class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/>
+            </svg>
+            +62 21 89462619
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Overview Section -->
+<section class="border-t border-slate-200 bg-white py-16 lg:py-20">
+  <div class="mx-auto w-full max-w-7xl px-5 lg:px-8">
+    <div class="mx-auto max-w-4xl">
+      <p class="section-label" data-reveal>Product Overview</p>
+      <h2 class="mt-4 text-2xl font-semibold text-slate-900" data-reveal>Ringkasan</h2>
+      
+      <div class="prose prose-slate mt-8 max-w-none" data-reveal>
+        <p class="text-lg leading-8 text-slate-700">
+          ARGA VISION adalah platform command center untuk visualisasi data monitoring real-time dengan fitur alert threshold, status perangkat, dan workflow eskalasi insiden.
+        </p>
+        
+        <div class="mt-8 grid gap-6 md:grid-cols-2">
+          <div class="rounded-lg border border-slate-200 bg-slate-50 p-6">
+            <h3 class="text-sm font-semibold uppercase tracking-wider text-slate-500">Karakteristik</h3>
+            <ul class="mt-4 space-y-2 text-sm text-slate-700">
+              <li>Real-time dashboard dengan customizable widgets</li>
+<li>Multi-level alert threshold dan eskalasi</li>
+<li>Role-based access control (RBAC)</li>
+<li>Mobile responsive dan PWA support</li>
+<li>API integration untuk sistem enterprise</li>
+            </ul>
+          </div>
+          
+          <div class="rounded-lg border border-slate-200 bg-slate-50 p-6">
+            <h3 class="text-sm font-semibold uppercase tracking-wider text-slate-500">Skenario Aplikasi</h3>
+            <div class="mt-4 flex flex-wrap gap-2">
+              <span class="badge badge-outline text-xs">Command Center</span>
+<span class="badge badge-outline text-xs">Operations Management</span>
+<span class="badge badge-outline text-xs">Compliance Reporting</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Specifications Section -->
+<section class="border-t border-slate-200 bg-white py-16 lg:py-20">
+  <div class="mx-auto w-full max-w-7xl px-5 lg:px-8">
+    <div class="grid gap-10 lg:grid-cols-[1fr,0.8fr]">
+      <!-- Specifications Table -->
+      <div>
+        <p class="section-label" data-reveal>Technical Specifications</p>
+        <h2 class="mt-4 text-2xl font-semibold text-slate-900" data-reveal>Spesifikasi Teknis</h2>
+        
+        <div class="mt-8 overflow-hidden rounded-xl border border-slate-200" data-reveal>
+          <table class="w-full text-sm">
+            <tbody class="divide-y divide-slate-200">
+              
+<tr class="hover:bg-slate-50">
+  <td class="px-4 py-3 text-sm font-medium text-slate-700">Deployment</td>
+  <td class="px-4 py-3 text-sm text-slate-600">Cloud SaaS atau On-premise</td>
+</tr>
+
+<tr class="hover:bg-slate-50">
+  <td class="px-4 py-3 text-sm font-medium text-slate-700">Database</td>
+  <td class="px-4 py-3 text-sm text-slate-600">PostgreSQL / TimescaleDB</td>
+</tr>
+
+<tr class="hover:bg-slate-50">
+  <td class="px-4 py-3 text-sm font-medium text-slate-700">API</td>
+  <td class="px-4 py-3 text-sm text-slate-600">RESTful API, WebSocket real-time</td>
+</tr>
+
+<tr class="hover:bg-slate-50">
+  <td class="px-4 py-3 text-sm font-medium text-slate-700">Authentication</td>
+  <td class="px-4 py-3 text-sm text-slate-600">SSO, LDAP, OAuth 2.0</td>
+</tr>
+
+<tr class="hover:bg-slate-50">
+  <td class="px-4 py-3 text-sm font-medium text-slate-700">Data Retention</td>
+  <td class="px-4 py-3 text-sm text-slate-600">Configurable, default 2 years</td>
+</tr>
+
+<tr class="hover:bg-slate-50">
+  <td class="px-4 py-3 text-sm font-medium text-slate-700">Concurrent Users</td>
+  <td class="px-4 py-3 text-sm text-slate-600">Unlimited (license based)</td>
+</tr>
+
+<tr class="hover:bg-slate-50">
+  <td class="px-4 py-3 text-sm font-medium text-slate-700">Mobile Support</td>
+  <td class="px-4 py-3 text-sm text-slate-600">iOS, Android, PWA</td>
+</tr>
+
+<tr class="hover:bg-slate-50">
+  <td class="px-4 py-3 text-sm font-medium text-slate-700">Integration</td>
+  <td class="px-4 py-3 text-sm text-slate-600">SCADA, ERP, SMS Gateway, Email</td>
+</tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <!-- Documents -->
+      <div class="space-y-8">
+        <div class="card p-6" data-reveal>
+          <h3 class="flex items-center gap-3 text-lg font-semibold text-slate-900">
+            <div class="grid h-10 w-10 place-items-center rounded-lg bg-accent-100">
+              <svg class="h-5 w-5 text-accent-600" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/>
+              </svg>
+            </div>
+            Dokumen Produk
+          </h3>
+          <ul class="mt-4 divide-y divide-slate-100">
+            
+<li class="py-3">
+  <a href="../downloads/arga-vision-overview.pdf" class="flex items-center justify-between gap-3 text-sm text-slate-700 transition-colors hover:text-brand-700">
+    <span>Product Overview</span>
+    <svg class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+      <path stroke-linecap="round" stroke-linejoin="round" d="M12 10v6m0 0l-3-3m3 3l3-3m2 8H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/>
+    </svg>
+  </a>
+</li>
+
+<li class="py-3">
+  <a href="../downloads/arga-vision-api.pdf" class="flex items-center justify-between gap-3 text-sm text-slate-700 transition-colors hover:text-brand-700">
+    <span>API Documentation</span>
+    <svg class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+      <path stroke-linecap="round" stroke-linejoin="round" d="M12 10v6m0 0l-3-3m3 3l3-3m2 8H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/>
+    </svg>
+  </a>
+</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Related Products Section -->
+<section class="border-t border-slate-200 bg-slate-50 py-16 lg:py-20">
+  <div class="mx-auto w-full max-w-7xl px-5 lg:px-8">
+    <p class="section-label" data-reveal>Produk Terkait</p>
+    <h2 class="mt-4 text-2xl font-semibold text-slate-900" data-reveal>Sering Dipakai Bersama</h2>
+    
+    <div class="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-4" data-stagger>
+      
+<article class="card card-hover overflow-hidden" data-reveal>
+  <div class="aspect-square overflow-hidden bg-slate-50">
+    <img 
+      src="../assets/images/products/anomaly-core.svg" 
+      alt="Predictive Insight Module" 
+      class="h-full w-full object-contain p-6 transition-transform duration-300 hover:scale-105"
+      loading="lazy"
+      onerror="this.src='/assets/images/product-placeholder.svg'"
+    />
+  </div>
+  <div class="p-5">
+    <div class="flex items-center justify-between gap-2">
+      <span class="badge badge-brand text-xs">ANOMALY CORE</span>
+      <span class="badge badge-warning text-xs">Available</span>
+    </div>
+    <h3 class="mt-3 text-lg font-semibold text-slate-900 line-clamp-2">Predictive Insight Module</h3>
+    <p class="mt-2 text-sm text-slate-600 line-clamp-2">Analitik tren dan deteksi anomali berbasis AI</p>
+    <div class="mt-4 flex items-center justify-between gap-3">
+      <a href="./predictive-insight-module.html" class="ui-link text-sm">Lihat Detail</a>
+      <span class="text-sm font-semibold text-slate-900">Add-on license</span>
+    </div>
+  </div>
+</article>
+
+<article class="card card-hover overflow-hidden" data-reveal>
+  <div class="aspect-square overflow-hidden bg-slate-50">
+    <img 
+      src="../assets/images/products/tel-gw-pro.svg" 
+      alt="Industrial Telemetry Gateway" 
+      class="h-full w-full object-contain p-6 transition-transform duration-300 hover:scale-105"
+      loading="lazy"
+      onerror="this.src='/assets/images/product-placeholder.svg'"
+    />
+  </div>
+  <div class="p-5">
+    <div class="flex items-center justify-between gap-2">
+      <span class="badge badge-brand text-xs">TEL-GW PRO</span>
+      <span class="badge badge-success text-xs">Ready Stock</span>
+    </div>
+    <h3 class="mt-3 text-lg font-semibold text-slate-900 line-clamp-2">Industrial Telemetry Gateway</h3>
+    <p class="mt-2 text-sm text-slate-600 line-clamp-2">Gateway telemetry dengan mode komunikasi hybrid</p>
+    <div class="mt-4 flex items-center justify-between gap-3">
+      <a href="./industrial-telemetry-gateway.html" class="ui-link text-sm">Lihat Detail</a>
+      <span class="text-sm font-semibold text-slate-900">Hubungi Sales</span>
+    </div>
+  </div>
+</article>
+    </div>
+  </div>
+</section>
+
+<!-- Inquiry CTA Section -->
+<section class="border-t border-slate-200 bg-white py-16 lg:py-20">
+  <div class="mx-auto w-full max-w-7xl px-5 lg:px-8">
+    <div class="card card-dark overflow-hidden p-8 lg:p-12" data-reveal>
+      <div class="grid gap-8 lg:grid-cols-2 lg:items-center">
+        <div>
+          <p class="text-xs font-semibold uppercase tracking-wide text-brand-300">Product Inquiry</p>
+          <h2 class="mt-4 text-2xl font-bold text-white lg:text-3xl">Tertarik dengan Operational Command Dashboard?</h2>
+          <p class="mt-4 text-base leading-7 text-slate-300">
+            Tim sales kami siap membantu memberikan informasi detail, demo produk, dan penawaran harga yang kompetitif.
+          </p>
+        </div>
+        
+        <div class="lg:text-right">
+          <div class="inline-flex flex-col gap-4 sm:flex-row">
+            <a href="../kontak.html?product=ARGA VISION" class="btn btn-primary px-8 py-4 text-base">
+              Request Quotation
+            </a>
+            <a href="mailto:sales@argatech.com?subject=Demo Request: Operational Command Dashboard" class="btn border border-white/20 bg-transparent px-8 py-4 text-base text-white hover:bg-white/10">
+              Request Demo
+            </a>
+          </div>
+          <p class="mt-4 text-sm text-slate-400">
+            Response time: &lt; 2 jam pada jam kerja
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+    
+<footer class="mt-20 border-t border-slate-800 bg-slate-950">
+  <div class="mx-auto w-full max-w-7xl px-5 py-12 lg:px-8 lg:py-16">
+    <!-- Footer Main Grid -->
+    <div class="grid gap-12 md:grid-cols-2 lg:grid-cols-4">
+      <!-- Brand Column -->
+      <div class="lg:col-span-2">
+        <div class="flex items-center gap-3">
+          <img src="../assets/icons/logo-512x512.png" alt="Fortuna Argatech" class="h-10 w-10 rounded-xl object-contain" width="40" height="40" />
+          <div>
+            <p class="font-display text-xs font-semibold uppercase tracking-widest text-brand-400">Industrial Intelligence</p>
+            <p class="text-lg font-semibold text-white">Fortuna Argatech</p>
+          </div>
+        </div>
+        <p class="mt-6 max-w-md text-sm leading-relaxed text-slate-400">Fortuna Argatech adalah perusahaan teknologi yang berfokus pada implementasi solusi digitalisasi industri, sistem telemetry canggih, dan integrasi Industrial Internet of Things untuk meningkatkan efisiensi operasional, akurasi data, serta pengambilan keputusan berbasis analitik.</p>
+        <!-- Social Links Placeholder -->
+        <div class="mt-6 flex items-center gap-4">
+          <a href="https://www.linkedin.com/company/cv-fortuna-argatech" class="flex h-9 w-9 items-center justify-center rounded-lg bg-slate-800 text-slate-400 transition-colors hover:bg-slate-700 hover:text-white" aria-label="LinkedIn">
+            <svg class="h-4 w-4" fill="currentColor" viewBox="0 0 24 24"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg>
+          </a>
+          <a href="https://www.youtube.com/@FortunaArgatech" class="flex h-9 w-9 items-center justify-center rounded-lg bg-slate-800 text-slate-400 transition-colors hover:bg-slate-700 hover:text-white" aria-label="YouTube">
+            <svg class="h-4 w-4" fill="currentColor" viewBox="0 0 24 24"><path d="M19.615 3.184c-3.604-.246-11.631-.245-15.23 0-3.897.266-4.356 2.62-4.385 8.816.029 6.185.484 8.549 4.385 8.816 3.6.245 11.626.246 15.23 0 3.897-.266 4.356-2.62 4.385-8.816-.029-6.185-.484-8.549-4.385-8.816zm-10.615 12.816v-8l8 3.993-8 4.007z"/></svg>
+          </a>
+          <a href="mailto:sales@argatech.com" class="flex h-9 w-9 items-center justify-center rounded-lg bg-slate-800 text-slate-400 transition-colors hover:bg-slate-700 hover:text-white" aria-label="Email">
+            <svg class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <!-- Navigation Column -->
+      <div>
+        <h3 class="text-sm font-semibold uppercase tracking-wider text-white">Navigasi</h3>
+        <nav class="mt-4 flex flex-col gap-3" aria-label="Footer navigation">
+        <a href="../index.html" class="block text-sm text-slate-400 transition-colors hover:text-white">Beranda</a>
+        <a href="../produk.html" class="block text-sm text-slate-400 transition-colors hover:text-white">Produk</a>
+        <a href="../solusi.html" class="block text-sm text-slate-400 transition-colors hover:text-white">Solusi</a>
+        <a href="../studi-kasus.html" class="block text-sm text-slate-400 transition-colors hover:text-white">Kasus</a>
+        <a href="../berita.html" class="block text-sm text-slate-400 transition-colors hover:text-white">Berita</a>
+        <a href="../dukungan.html" class="block text-sm text-slate-400 transition-colors hover:text-white">Dukungan</a>
+        <a href="../tentang-kami.html" class="block text-sm text-slate-400 transition-colors hover:text-white">Tentang</a>
+        <a href="../kontak.html" class="block text-sm text-slate-400 transition-colors hover:text-white">Kontak</a>
+        </nav>
+      </div>
+
+      <!-- Contact Column -->
+      <div>
+        <h3 class="text-sm font-semibold uppercase tracking-wider text-white">Kontak</h3>
+        <address class="mt-4 flex flex-col gap-3 not-italic">
+          <p class="text-sm leading-relaxed text-slate-400">Jl. Nangka Raya No.10A, Kayuringin Jaya, Bekasi Selatan, Jawa Barat</p>
+          <a href="mailto:sales@argatech.com" class="text-sm text-slate-400 transition-colors hover:text-white">sales@argatech.com</a>
+          <a href="tel:+622189462619" class="text-sm text-slate-400 transition-colors hover:text-white">+62 21 89462619</a>
+        </address>
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer Bottom -->
+  <div class="border-t border-slate-800/50">
+    <div class="mx-auto flex w-full max-w-7xl flex-col items-center justify-between gap-4 px-5 py-6 text-center md:flex-row md:text-left lg:px-8">
+      <p class="text-xs text-slate-500">&copy; 2026 Fortuna Argatech. Semua hak cipta dilindungi.</p>
+      <p class="text-xs text-slate-600">Dibangun dengan semantic HTML, Tailwind CSS, dan JavaScript.</p>
+    </div>
+  </div>
+</footer>
+
+    <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://argatech.com/#organization","name":"Fortuna Argatech","url":"https://argatech.com/","email":"mailto:sales@argatech.com","telephone":"+622189462619"},{"@type":"WebSite","@id":"https://argatech.com/#website","url":"https://argatech.com/","name":"Fortuna Argatech","inLanguage":"id-ID"},{"@type":"BreadcrumbList","@id":"https://argatech.com/produk/operational-command-dashboard.html#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Beranda","item":"https://argatech.com/"},{"@type":"ListItem","position":2,"name":"Produk","item":"https://argatech.com/produk.html"},{"@type":"ListItem","position":3,"name":"Operational Command Dashboard","item":"https://argatech.com/produk/operational-command-dashboard.html"}]},{"@type":"WebPage","@id":"https://argatech.com/produk/operational-command-dashboard.html#webpage","url":"https://argatech.com/produk/operational-command-dashboard.html","name":"Operational Command Dashboard","description":"Portofolio perangkat dan sistem akuisisi data yang dirancang untuk lingkungan industri dan geoteknik.","inLanguage":"id-ID","isPartOf":{"@id":"https://argatech.com/#website"},"breadcrumb":{"@id":"https://argatech.com/produk/operational-command-dashboard.html#breadcrumb"}},{"@type":"Product","@id":"https://argatech.com/produk/operational-command-dashboard.html#product","name":"Operational Command Dashboard","description":"ARGA VISION adalah platform command center untuk visualisasi data monitoring real-time dengan fitur alert threshold, status perangkat, dan workflow eskalasi insiden.","sku":"ARGA VISION","brand":{"@type":"Brand","name":"Fortuna Argatech"},"manufacturer":{"@id":"https://argatech.com/#organization"},"category":"Software & Platform","image":["https://argatech.com/assets/images/products/arga-vision.svg","https://argatech.com/assets/images/products/arga-vision.svg"],"offers":{"@type":"Offer","url":"https://argatech.com/produk/operational-command-dashboard.html","priceCurrency":"IDR","availability":"https://schema.org/PreOrder","seller":{"@id":"https://argatech.com/#organization"}},"keywords":"Command Center, Operations Management, Compliance Reporting"}]}</script>
+
+    <script src="../assets/js/main.js" defer></script>
+  </body>
+</html>

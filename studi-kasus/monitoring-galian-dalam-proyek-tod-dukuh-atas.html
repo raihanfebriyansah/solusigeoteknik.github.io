@@ -1,0 +1,480 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Monitoring Galian Dalam Proyek TOD Dukuh Atas | Fortuna Argatech</title>
+    <meta name="description" content="Rangkaian studi implementasi lapangan untuk mempercepat adopsi monitoring berbasis data." />
+    <link rel="canonical" href="https://argatech.com/studi-kasus/monitoring-galian-dalam-proyek-tod-dukuh-atas.html" />
+    <meta name="robots" content="index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1" />
+    
+    <!-- Theme & App Config -->
+    <meta name="theme-color" content="#0284c7" />
+    <meta name="msapplication-TileColor" content="#0284c7" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+    <meta name="apple-mobile-web-app-title" content="Fortuna Argatech" />
+    
+    <!-- Favicon & App Icons -->
+    <link rel="icon" href="../assets/icons/favicon.ico" sizes="any" />
+    <link rel="icon" type="image/png" sizes="32x32" href="../assets/icons/favicon-32x32.png" />
+    <link rel="icon" type="image/png" sizes="16x16" href="../assets/icons/favicon-16x16.png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="../assets/icons/apple-touch-icon.png" />
+    <link rel="manifest" href="../assets/icons/site.webmanifest" />
+    
+    <!-- Open Graph -->
+    <meta property="og:type" content="article" />
+    <meta property="og:locale" content="id_ID" />
+    <meta property="og:site_name" content="Fortuna Argatech" />
+    <meta property="og:title" content="Monitoring Galian Dalam Proyek TOD Dukuh Atas | Fortuna Argatech" />
+    <meta property="og:description" content="Rangkaian studi implementasi lapangan untuk mempercepat adopsi monitoring berbasis data." />
+    <meta property="og:url" content="https://argatech.com/studi-kasus/monitoring-galian-dalam-proyek-tod-dukuh-atas.html" />
+    <meta property="og:image" content="https://argatech.com/assets/images/og-default.jpg" />
+    
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:site" content="@fortunaargatech" />
+    <meta name="twitter:title" content="Monitoring Galian Dalam Proyek TOD Dukuh Atas | Fortuna Argatech" />
+    <meta name="twitter:description" content="Rangkaian studi implementasi lapangan untuk mempercepat adopsi monitoring berbasis data." />
+    <meta name="twitter:image" content="https://argatech.com/assets/images/og-default.jpg" />
+    
+    <!-- Preconnect & Preload -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" />
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="../assets/css/app.css" />
+    
+    <!-- DNS Prefetch for potential external resources -->
+    <link rel="dns-prefetch" href="https://www.google-analytics.com" />
+  </head>
+  <body class="bg-slate-50 text-slate-900 antialiased">
+    <a href="#main-content" class="sr-only focus:not-sr-only focus:absolute focus:left-4 focus:top-4 focus:z-100 focus:rounded-md focus:bg-white focus:px-4 focus:py-2 focus:text-sm focus:font-semibold focus:text-brand-700">Langsung ke konten</a>
+
+    
+<header class="sticky top-0 z-50 border-b border-slate-200/80 bg-white/90 backdrop-blur-lg" data-site-header>
+  <div class="mx-auto flex w-full max-w-7xl items-center justify-between px-5 py-4 lg:px-8">
+    <a href="../index.html" class="flex items-center gap-3">
+      <img src="../assets/icons/logo-512x512.png" alt="Fortuna Argatech" class="h-10 w-10 rounded-xl object-contain" width="40" height="40" />
+      <div>
+        <p class="font-display text-sm tracking-[0.14em] text-slate-500">INDUSTRIAL INTELLIGENCE</p>
+        <p class="text-base font-semibold text-slate-900">Fortuna Argatech</p>
+      </div>
+    </a>
+
+    <nav class="hidden items-center gap-1 lg:flex" aria-label="Main navigation">
+      <a href="../index.html" class="rounded-full px-4 py-2 text-sm font-semibold transition-colors text-slate-600 hover:text-brand-700 hover:bg-slate-100">Beranda</a>
+<a href="../produk.html" class="rounded-full px-4 py-2 text-sm font-semibold transition-colors text-slate-600 hover:text-brand-700 hover:bg-slate-100">Produk</a>
+<a href="../solusi.html" class="rounded-full px-4 py-2 text-sm font-semibold transition-colors text-slate-600 hover:text-brand-700 hover:bg-slate-100">Solusi</a>
+<a href="../studi-kasus.html" class="rounded-full px-4 py-2 text-sm font-semibold transition-colors text-slate-600 hover:text-brand-700 hover:bg-slate-100">Kasus</a>
+<a href="../berita.html" class="rounded-full px-4 py-2 text-sm font-semibold transition-colors text-slate-600 hover:text-brand-700 hover:bg-slate-100">Berita</a>
+<a href="../dukungan.html" class="rounded-full px-4 py-2 text-sm font-semibold transition-colors text-slate-600 hover:text-brand-700 hover:bg-slate-100">Dukungan</a>
+<a href="../tentang-kami.html" class="rounded-full px-4 py-2 text-sm font-semibold transition-colors text-slate-600 hover:text-brand-700 hover:bg-slate-100">Tentang</a>
+<a href="../kontak.html" class="rounded-full px-4 py-2 text-sm font-semibold transition-colors text-slate-600 hover:text-brand-700 hover:bg-slate-100">Kontak</a>
+    </nav>
+
+    <a href="../kontak.html" class="hidden rounded-full border border-brand-700 px-4 py-2 text-sm font-semibold text-brand-700 transition-colors hover:bg-brand-700 hover:text-white lg:inline-flex">Konsultasi</a>
+
+    <button type="button" class="inline-flex h-11 w-11 items-center justify-center rounded-xl border border-slate-200 text-slate-700 lg:hidden" data-mobile-toggle aria-expanded="false" aria-controls="mobile-nav" aria-label="Buka navigasi">
+      <span class="sr-only">Buka navigasi</span>
+      <svg viewBox="0 0 24 24" class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round">
+        <path d="M4 7h16M4 12h16M4 17h16" />
+      </svg>
+    </button>
+  </div>
+
+  <div id="mobile-nav" class="hidden border-t border-slate-200 bg-white lg:hidden" data-mobile-nav>
+    <div class="mx-auto grid w-full max-w-7xl gap-1 px-5 py-4">
+      <a href="../index.html" class="rounded-xl px-4 py-3 text-sm font-semibold text-slate-700 hover:bg-slate-100 hover:text-brand-700">Beranda</a>
+<a href="../produk.html" class="rounded-xl px-4 py-3 text-sm font-semibold text-slate-700 hover:bg-slate-100 hover:text-brand-700">Produk</a>
+<a href="../solusi.html" class="rounded-xl px-4 py-3 text-sm font-semibold text-slate-700 hover:bg-slate-100 hover:text-brand-700">Solusi</a>
+<a href="../studi-kasus.html" class="rounded-xl px-4 py-3 text-sm font-semibold text-slate-700 hover:bg-slate-100 hover:text-brand-700">Kasus</a>
+<a href="../berita.html" class="rounded-xl px-4 py-3 text-sm font-semibold text-slate-700 hover:bg-slate-100 hover:text-brand-700">Berita</a>
+<a href="../dukungan.html" class="rounded-xl px-4 py-3 text-sm font-semibold text-slate-700 hover:bg-slate-100 hover:text-brand-700">Dukungan</a>
+<a href="../tentang-kami.html" class="rounded-xl px-4 py-3 text-sm font-semibold text-slate-700 hover:bg-slate-100 hover:text-brand-700">Tentang</a>
+<a href="../kontak.html" class="rounded-xl px-4 py-3 text-sm font-semibold text-slate-700 hover:bg-slate-100 hover:text-brand-700">Kontak</a>
+      <a href="../kontak.html" class="mt-2 inline-flex items-center justify-center rounded-xl bg-brand-700 px-4 py-3 text-sm font-semibold text-white">Hubungi Tim</a>
+    </div>
+  </div>
+</header>
+
+    <main id="main-content"><!-- Hero Section -->
+<section class="relative overflow-hidden bg-gradient-hero">
+  <div class="pointer-events-none absolute inset-0">
+    <div class="absolute -right-32 -top-32 h-80 w-80 rounded-full bg-brand-200/50 blur-3xl"></div>
+    <div class="absolute bottom-0 left-1/4 h-64 w-64 rounded-full bg-accent-200/30 blur-3xl"></div>
+    <div class="absolute inset-0 bg-grid opacity-30"></div>
+  </div>
+
+  <div class="relative mx-auto w-full max-w-7xl px-5 py-16 lg:px-8 lg:py-24">
+    <nav class="flex flex-wrap items-center gap-3 text-sm" aria-label="Breadcrumb">
+          <a href="../index.html" class="text-white/80 hover:text-white transition-colors">Beranda</a>
+          <span class="text-white/50">/</span>
+          <a href="../studi-kasus.html" class="text-white/80 hover:text-white transition-colors">Studi Kasus</a>
+          <span class="text-white/50">/</span>
+          <span class="text-white">Monitoring Galian Dalam Proyek TOD Dukuh Atas</span>
+        </nav>
+
+    <div class="mt-10">
+      <div class="inline-flex items-center gap-2 rounded-full border border-brand-200 bg-white/80 px-4 py-2 backdrop-blur-sm" data-reveal>
+        <span class="badge badge-brand">Galian Dalam</span>
+        <span class="text-sm text-slate-500">Jakarta Pusat</span>
+      </div>
+      
+      <h1 class="mt-6 max-w-4xl font-display text-3xl font-bold leading-[1.15] text-slate-950 lg:text-4xl" data-reveal>
+        Monitoring Galian Dalam Proyek TOD Dukuh Atas
+      </h1>
+      
+      <p class="mt-6 max-w-3xl text-lg leading-8 text-slate-600" data-reveal>
+        Sistem monitoring keselamatan galian dalam untuk proyek Transit Oriented Development (TOD) Dukuh Atas dengan kedalaman galian 28 meter di area urban padat dengan multiple basement.
+      </p>
+
+      <div class="mt-8 flex flex-wrap items-center gap-6" data-reveal>
+        <div class="flex items-center gap-2">
+          <svg class="h-5 w-5 text-slate-400" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4" />
+          </svg>
+          <span class="text-sm text-slate-600">PT Adhi Karya (Persero) Tbk</span>
+        </div>
+        <div class="flex items-center gap-2">
+          <svg class="h-5 w-5 text-slate-400" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z" />
+          </svg>
+          <span class="text-sm text-slate-600">2024</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Case Navigation Pills -->
+<section class="sticky top-[73px] z-40 border-b border-slate-200 bg-white/95 backdrop-blur-sm">
+  <div class="mx-auto w-full max-w-7xl px-5 lg:px-8">
+    <div class="hide-scrollbar flex gap-2 overflow-x-auto py-4">
+      <a href="./sistem-monitoring-otomatis-jembatan-mahakam-iv.html" class="inline-flex shrink-0 items-center gap-2 rounded-full px-4 py-2 text-sm font-semibold transition-colors bg-slate-100 text-slate-700 hover:bg-brand-100 hover:text-brand-700">
+        Sistem Monitoring Otomatis Jembatan Mahakam IV
+      </a>
+<a href="./monitoring-settlement-terowongan-mrt-jakarta-fase-2.html" class="inline-flex shrink-0 items-center gap-2 rounded-full px-4 py-2 text-sm font-semibold transition-colors bg-slate-100 text-slate-700 hover:bg-brand-100 hover:text-brand-700">
+        Monitoring Settlement Terowongan MRT Jakarta Fase 2
+      </a>
+<a href="./early-warning-system-longsor-jalur-puncak-cianjur.html" class="inline-flex shrink-0 items-center gap-2 rounded-full px-4 py-2 text-sm font-semibold transition-colors bg-slate-100 text-slate-700 hover:bg-brand-100 hover:text-brand-700">
+        Early Warning System Longsor Jalur Puncak-Cianjur
+      </a>
+<a href="./monitoring-subgrade-settlement-kereta-cepat-jakarta-bandung.html" class="inline-flex shrink-0 items-center gap-2 rounded-full px-4 py-2 text-sm font-semibold transition-colors bg-slate-100 text-slate-700 hover:bg-brand-100 hover:text-brand-700">
+        Monitoring Subgrade Settlement Kereta Cepat Jakarta-Bandung
+      </a>
+<a href="./monitoring-galian-dalam-proyek-tod-dukuh-atas.html" class="inline-flex shrink-0 items-center gap-2 rounded-full px-4 py-2 text-sm font-semibold transition-colors bg-brand-600 text-white">
+        Monitoring Galian Dalam Proyek TOD Dukuh Atas
+      </a>
+<a href="./slope-monitoring-tambang-batubara-kalimantan.html" class="inline-flex shrink-0 items-center gap-2 rounded-full px-4 py-2 text-sm font-semibold transition-colors bg-slate-100 text-slate-700 hover:bg-brand-100 hover:text-brand-700">
+        Slope Monitoring Tambang Batubara Kalimantan
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- Project Overview Section -->
+<section class="mx-auto w-full max-w-7xl px-5 py-16 lg:px-8 lg:py-20">
+  <div class="grid gap-12 lg:grid-cols-[1.2fr,0.8fr]">
+    <div data-reveal>
+      <h2 class="text-2xl font-semibold text-slate-900">Ikhtisar Proyek</h2>
+      <div class="mt-6 prose prose-slate max-w-none">
+        <p class="text-base leading-8 text-slate-600">Proyek TOD Dukuh Atas melibatkan galian dalam 28 meter di jantung kota Jakarta, berdekatan dengan stasiun MRT, jalur kereta api, dan bangunan tinggi eksisting. Monitoring komprehensif diperlukan untuk memastikan keselamatan konstruksi dan meminimalkan dampak terhadap infrastruktur sekitar.</p>
+      </div>
+
+      <div class="mt-8 rounded-2xl border border-amber-200 bg-amber-50 p-6">
+        <div class="flex items-start gap-4">
+          <div class="grid h-10 w-10 shrink-0 place-items-center rounded-lg bg-amber-100">
+            <svg class="h-5 w-5 text-amber-600" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-3L13.732 4c-.77-1.333-2.694-1.333-3.464 0L3.34 16c-.77 1.333.192 3 1.732 3z" />
+            </svg>
+          </div>
+          <div>
+            <h3 class="font-semibold text-amber-900">Tantangan</h3>
+            <p class="mt-2 text-sm leading-7 text-amber-800">Lokasi proyek dikelilingi oleh infrastruktur kritis dan bangunan high-rise. Setiap pergerakan tanah berlebih dapat berdampak pada stabilitas struktur sekitar. Koordinasi dengan multiple stakeholder memerlukan sistem reporting yang transparan dan real-time.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="mt-6 rounded-2xl border border-emerald-200 bg-emerald-50 p-6">
+        <div class="flex items-start gap-4">
+          <div class="grid h-10 w-10 shrink-0 place-items-center rounded-lg bg-emerald-100">
+            <svg class="h-5 w-5 text-emerald-600" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
+            </svg>
+          </div>
+          <div>
+            <h3 class="font-semibold text-emerald-900">Solusi</h3>
+            <p class="mt-2 text-sm leading-7 text-emerald-800">Fortuna Argatech mengimplementasikan sistem monitoring terintegrasi dengan 64 inclinometer, 48 settlement points, 32 strut load cells, dan 24 piezometer. Platform monitoring menyediakan akses multi-user dengan role-based permission untuk berbagai stakeholder.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Key Results -->
+    <aside data-reveal>
+      <div class="card card-dark p-7 lg:sticky lg:top-32">
+        <h3 class="flex items-center gap-3 text-lg font-semibold text-white">
+          <svg class="h-5 w-5 text-brand-300" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M13 7h8m0 0v8m0-8l-8 8-4-4-6 6" />
+          </svg>
+          Hasil Utama
+        </h3>
+        <div class="mt-6 space-y-4">
+          
+<div class="rounded-xl border border-white/10 bg-white/5 p-4">
+  <div class="text-2xl font-bold text-white">< 35mm</div>
+  <div class="mt-1 text-sm font-semibold text-slate-300">Wall Deflection</div>
+  <p class="mt-2 text-xs leading-relaxed text-slate-400">Maksimum defleksi dinding diaphragm</p>
+</div>
+
+<div class="rounded-xl border border-white/10 bg-white/5 p-4">
+  <div class="text-2xl font-bold text-white">< 20mm</div>
+  <div class="mt-1 text-sm font-semibold text-slate-300">Settlement Control</div>
+  <p class="mt-2 text-xs leading-relaxed text-slate-400">Settlement bangunan sekitar terkendali</p>
+</div>
+
+<div class="rounded-xl border border-white/10 bg-white/5 p-4">
+  <div class="text-2xl font-bold text-white">0</div>
+  <div class="mt-1 text-sm font-semibold text-slate-300">Zero Incident</div>
+  <p class="mt-2 text-xs leading-relaxed text-slate-400">Tidak ada kecelakaan terkait galian</p>
+</div>
+
+<div class="rounded-xl border border-white/10 bg-white/5 p-4">
+  <div class="text-2xl font-bold text-white">15 user</div>
+  <div class="mt-1 text-sm font-semibold text-slate-300">Stakeholder Access</div>
+  <p class="mt-2 text-xs leading-relaxed text-slate-400">Akses real-time untuk semua pihak</p>
+</div>
+        </div>
+      </div>
+    </aside>
+  </div>
+</section>
+
+<!-- Monitoring Content Section -->
+<section class="border-t border-slate-200 bg-slate-50">
+  <div class="mx-auto w-full max-w-7xl px-5 py-16 lg:px-8 lg:py-20">
+    <div class="text-center" data-reveal>
+      <p class="section-label">Konten Monitoring</p>
+      <h2 class="mt-4 text-2xl font-semibold text-slate-900">Sistem yang Diimplementasikan</h2>
+    </div>
+
+    <div class="mt-12 overflow-hidden rounded-2xl border border-slate-200 bg-white" data-reveal>
+      <table class="w-full">
+        <thead>
+          <tr class="border-b border-slate-200 bg-slate-50">
+            <th class="px-6 py-4 text-left text-sm font-semibold text-slate-900">Jenis Monitoring</th>
+            <th class="px-6 py-4 text-left text-sm font-semibold text-slate-900">Jumlah</th>
+            <th class="px-6 py-4 text-left text-sm font-semibold text-slate-900">Instrumen</th>
+          </tr>
+        </thead>
+        <tbody class="divide-y divide-slate-200">
+          
+<tr class="hover:bg-slate-50 transition-colors">
+  <td class="px-6 py-4 text-sm text-slate-900">Lateral Wall Movement</td>
+  <td class="px-6 py-4 text-sm text-slate-600">64 titik</td>
+  <td class="px-6 py-4 text-sm text-slate-600">In-Place Inclinometer</td>
+</tr>
+
+<tr class="hover:bg-slate-50 transition-colors">
+  <td class="px-6 py-4 text-sm text-slate-900">Ground Settlement</td>
+  <td class="px-6 py-4 text-sm text-slate-600">48 titik</td>
+  <td class="px-6 py-4 text-sm text-slate-600">Settlement Marker + Auto Level</td>
+</tr>
+
+<tr class="hover:bg-slate-50 transition-colors">
+  <td class="px-6 py-4 text-sm text-slate-900">Strut Load</td>
+  <td class="px-6 py-4 text-sm text-slate-600">32 titik</td>
+  <td class="px-6 py-4 text-sm text-slate-600">Vibrating Wire Load Cell</td>
+</tr>
+
+<tr class="hover:bg-slate-50 transition-colors">
+  <td class="px-6 py-4 text-sm text-slate-900">Groundwater Level</td>
+  <td class="px-6 py-4 text-sm text-slate-600">24 titik</td>
+  <td class="px-6 py-4 text-sm text-slate-600">Vibrating Wire Piezometer</td>
+</tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<!-- Project Gallery Section -->
+<section class="mx-auto w-full max-w-7xl px-5 py-16 lg:px-8 lg:py-20">
+  <div class="text-center" data-reveal>
+    <p class="section-label">Galeri Proyek</p>
+    <h2 class="mt-4 text-2xl font-semibold text-slate-900">Dokumentasi Implementasi</h2>
+  </div>
+
+  <div class="mt-12 grid gap-6 sm:grid-cols-2" data-stagger>
+    
+<figure class="group card overflow-hidden" data-reveal>
+  <div class="aspect-video w-full overflow-hidden bg-slate-100">
+    <svg class="h-full w-full text-slate-300" fill="currentColor" viewBox="0 0 400 300">
+      <rect width="400" height="300" fill="#f1f5f9"/>
+      <text x="200" y="150" font-family="Arial" font-size="12" fill="#94a3b8" text-anchor="middle">case-dukuhatas-1.svg</text>
+    </svg>
+  </div>
+  <figcaption class="p-4">
+    <p class="text-sm leading-6 text-slate-600">Instalasi inclinometer pada dinding diaphragm</p>
+  </figcaption>
+</figure>
+
+<figure class="group card overflow-hidden" data-reveal>
+  <div class="aspect-video w-full overflow-hidden bg-slate-100">
+    <svg class="h-full w-full text-slate-300" fill="currentColor" viewBox="0 0 400 300">
+      <rect width="400" height="300" fill="#f1f5f9"/>
+      <text x="200" y="150" font-family="Arial" font-size="12" fill="#94a3b8" text-anchor="middle">case-dukuhatas-2.svg</text>
+    </svg>
+  </div>
+  <figcaption class="p-4">
+    <p class="text-sm leading-6 text-slate-600">Load cell pada strut support</p>
+  </figcaption>
+</figure>
+
+<figure class="group card overflow-hidden" data-reveal>
+  <div class="aspect-video w-full overflow-hidden bg-slate-100">
+    <svg class="h-full w-full text-slate-300" fill="currentColor" viewBox="0 0 400 300">
+      <rect width="400" height="300" fill="#f1f5f9"/>
+      <text x="200" y="150" font-family="Arial" font-size="12" fill="#94a3b8" text-anchor="middle">case-dukuhatas-3.svg</text>
+    </svg>
+  </div>
+  <figcaption class="p-4">
+    <p class="text-sm leading-6 text-slate-600">Overview galian dari udara</p>
+  </figcaption>
+</figure>
+
+<figure class="group card overflow-hidden" data-reveal>
+  <div class="aspect-video w-full overflow-hidden bg-slate-100">
+    <svg class="h-full w-full text-slate-300" fill="currentColor" viewBox="0 0 400 300">
+      <rect width="400" height="300" fill="#f1f5f9"/>
+      <text x="200" y="150" font-family="Arial" font-size="12" fill="#94a3b8" text-anchor="middle">case-dukuhatas-4.svg</text>
+    </svg>
+  </div>
+  <figcaption class="p-4">
+    <p class="text-sm leading-6 text-slate-600">Meeting koordinasi dengan dashboard live</p>
+  </figcaption>
+</figure>
+  </div>
+</section>
+
+<!-- Related Solution Section -->
+<section class="border-t border-slate-200 bg-slate-50">
+  <div class="mx-auto w-full max-w-7xl px-5 py-16 lg:px-8 lg:py-20">
+    <div class="card p-8 lg:p-10" data-reveal>
+      <div class="grid gap-8 lg:grid-cols-[1fr,auto] lg:items-center">
+        <div>
+          <p class="section-label">Solusi Terkait</p>
+          <h2 class="mt-3 text-2xl font-semibold text-slate-900">Monitoring Galian Dalam</h2>
+          <p class="mt-3 text-base leading-7 text-slate-600">Sistem monitoring keselamatan otomatis untuk struktur penahan galian pondasi dan bangunan penting.</p>
+        </div>
+        <div class="flex flex-wrap gap-3">
+          <a href="../solusi/monitoring-galian-dalam.html" class="btn btn-primary">Pelajari Solusi</a>
+          <a href="../kontak.html" class="btn btn-secondary">Diskusikan Proyek</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Case Navigation (Prev/Next) -->
+<section class="border-t border-slate-200">
+  <div class="mx-auto w-full max-w-7xl px-5 py-10 lg:px-8">
+    <div class="grid gap-4 sm:grid-cols-2">
+      <a href="./monitoring-subgrade-settlement-kereta-cepat-jakarta-bandung.html" class="card p-5 transition-all hover:border-brand-300 hover:shadow-md group">
+    <div class="flex items-center gap-3 ">
+      <div class="grid h-10 w-10 shrink-0 place-items-center rounded-lg bg-slate-100 text-slate-600 transition-colors group-hover:bg-brand-100 group-hover:text-brand-700">
+        <svg class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M15 19l-7-7 7-7"/></svg>
+      </div>
+      <div class="">
+        <p class="text-xs text-slate-500">Sebelumnya</p>
+        <p class="mt-1 text-sm font-semibold text-slate-900 line-clamp-1 group-hover:text-brand-700 transition-colors">Monitoring Subgrade Settlement Kereta Cepat Jakarta-Bandung</p>
+      </div>
+    </div>
+  </a>
+      <a href="./slope-monitoring-tambang-batubara-kalimantan.html" class="card p-5 transition-all hover:border-brand-300 hover:shadow-md group">
+    <div class="flex items-center gap-3 flex-row-reverse">
+      <div class="grid h-10 w-10 shrink-0 place-items-center rounded-lg bg-slate-100 text-slate-600 transition-colors group-hover:bg-brand-100 group-hover:text-brand-700">
+        <svg class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7"/></svg>
+      </div>
+      <div class="text-right">
+        <p class="text-xs text-slate-500">Berikutnya</p>
+        <p class="mt-1 text-sm font-semibold text-slate-900 line-clamp-1 group-hover:text-brand-700 transition-colors">Slope Monitoring Tambang Batubara Kalimantan</p>
+      </div>
+    </div>
+  </a>
+    </div>
+  </div>
+</section>
+</main>
+
+    
+<footer class="mt-20 border-t border-slate-800 bg-slate-950">
+  <div class="mx-auto w-full max-w-7xl px-5 py-12 lg:px-8 lg:py-16">
+    <!-- Footer Main Grid -->
+    <div class="grid gap-12 md:grid-cols-2 lg:grid-cols-4">
+      <!-- Brand Column -->
+      <div class="lg:col-span-2">
+        <div class="flex items-center gap-3">
+          <img src="../assets/icons/logo-512x512.png" alt="Fortuna Argatech" class="h-10 w-10 rounded-xl object-contain" width="40" height="40" />
+          <div>
+            <p class="font-display text-xs font-semibold uppercase tracking-widest text-brand-400">Industrial Intelligence</p>
+            <p class="text-lg font-semibold text-white">Fortuna Argatech</p>
+          </div>
+        </div>
+        <p class="mt-6 max-w-md text-sm leading-relaxed text-slate-400">Fortuna Argatech adalah perusahaan teknologi yang berfokus pada implementasi solusi digitalisasi industri, sistem telemetry canggih, dan integrasi Industrial Internet of Things untuk meningkatkan efisiensi operasional, akurasi data, serta pengambilan keputusan berbasis analitik.</p>
+        <!-- Social Links Placeholder -->
+        <div class="mt-6 flex items-center gap-4">
+          <a href="https://www.linkedin.com/company/cv-fortuna-argatech" class="flex h-9 w-9 items-center justify-center rounded-lg bg-slate-800 text-slate-400 transition-colors hover:bg-slate-700 hover:text-white" aria-label="LinkedIn">
+            <svg class="h-4 w-4" fill="currentColor" viewBox="0 0 24 24"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg>
+          </a>
+          <a href="https://www.youtube.com/@FortunaArgatech" class="flex h-9 w-9 items-center justify-center rounded-lg bg-slate-800 text-slate-400 transition-colors hover:bg-slate-700 hover:text-white" aria-label="YouTube">
+            <svg class="h-4 w-4" fill="currentColor" viewBox="0 0 24 24"><path d="M19.615 3.184c-3.604-.246-11.631-.245-15.23 0-3.897.266-4.356 2.62-4.385 8.816.029 6.185.484 8.549 4.385 8.816 3.6.245 11.626.246 15.23 0 3.897-.266 4.356-2.62 4.385-8.816-.029-6.185-.484-8.549-4.385-8.816zm-10.615 12.816v-8l8 3.993-8 4.007z"/></svg>
+          </a>
+          <a href="mailto:sales@argatech.com" class="flex h-9 w-9 items-center justify-center rounded-lg bg-slate-800 text-slate-400 transition-colors hover:bg-slate-700 hover:text-white" aria-label="Email">
+            <svg class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <!-- Navigation Column -->
+      <div>
+        <h3 class="text-sm font-semibold uppercase tracking-wider text-white">Navigasi</h3>
+        <nav class="mt-4 flex flex-col gap-3" aria-label="Footer navigation">
+        <a href="../index.html" class="block text-sm text-slate-400 transition-colors hover:text-white">Beranda</a>
+        <a href="../produk.html" class="block text-sm text-slate-400 transition-colors hover:text-white">Produk</a>
+        <a href="../solusi.html" class="block text-sm text-slate-400 transition-colors hover:text-white">Solusi</a>
+        <a href="../studi-kasus.html" class="block text-sm text-slate-400 transition-colors hover:text-white">Kasus</a>
+        <a href="../berita.html" class="block text-sm text-slate-400 transition-colors hover:text-white">Berita</a>
+        <a href="../dukungan.html" class="block text-sm text-slate-400 transition-colors hover:text-white">Dukungan</a>
+        <a href="../tentang-kami.html" class="block text-sm text-slate-400 transition-colors hover:text-white">Tentang</a>
+        <a href="../kontak.html" class="block text-sm text-slate-400 transition-colors hover:text-white">Kontak</a>
+        </nav>
+      </div>
+
+      <!-- Contact Column -->
+      <div>
+        <h3 class="text-sm font-semibold uppercase tracking-wider text-white">Kontak</h3>
+        <address class="mt-4 flex flex-col gap-3 not-italic">
+          <p class="text-sm leading-relaxed text-slate-400">Jl. Nangka Raya No.10A, Kayuringin Jaya, Bekasi Selatan, Jawa Barat</p>
+          <a href="mailto:sales@argatech.com" class="text-sm text-slate-400 transition-colors hover:text-white">sales@argatech.com</a>
+          <a href="tel:+622189462619" class="text-sm text-slate-400 transition-colors hover:text-white">+62 21 89462619</a>
+        </address>
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer Bottom -->
+  <div class="border-t border-slate-800/50">
+    <div class="mx-auto flex w-full max-w-7xl flex-col items-center justify-between gap-4 px-5 py-6 text-center md:flex-row md:text-left lg:px-8">
+      <p class="text-xs text-slate-500">&copy; 2026 Fortuna Argatech. Semua hak cipta dilindungi.</p>
+      <p class="text-xs text-slate-600">Dibangun dengan semantic HTML, Tailwind CSS, dan JavaScript.</p>
+    </div>
+  </div>
+</footer>
+
+    <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://argatech.com/#organization","name":"Fortuna Argatech","url":"https://argatech.com/","email":"mailto:sales@argatech.com","telephone":"+622189462619"},{"@type":"WebSite","@id":"https://argatech.com/#website","url":"https://argatech.com/","name":"Fortuna Argatech","inLanguage":"id-ID"},{"@type":"BreadcrumbList","@id":"https://argatech.com/studi-kasus/monitoring-galian-dalam-proyek-tod-dukuh-atas.html#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Beranda","item":"https://argatech.com/"},{"@type":"ListItem","position":2,"name":"Kasus","item":"https://argatech.com/studi-kasus.html"},{"@type":"ListItem","position":3,"name":"Monitoring Galian Dalam Proyek TOD Dukuh Atas","item":"https://argatech.com/studi-kasus/monitoring-galian-dalam-proyek-tod-dukuh-atas.html"}]},{"@type":"WebPage","@id":"https://argatech.com/studi-kasus/monitoring-galian-dalam-proyek-tod-dukuh-atas.html#webpage","url":"https://argatech.com/studi-kasus/monitoring-galian-dalam-proyek-tod-dukuh-atas.html","name":"Monitoring Galian Dalam Proyek TOD Dukuh Atas","description":"Rangkaian studi implementasi lapangan untuk mempercepat adopsi monitoring berbasis data.","inLanguage":"id-ID","isPartOf":{"@id":"https://argatech.com/#website"},"breadcrumb":{"@id":"https://argatech.com/studi-kasus/monitoring-galian-dalam-proyek-tod-dukuh-atas.html#breadcrumb"}},{"@type":"Article","headline":"Monitoring Galian Dalam Proyek TOD Dukuh Atas","mainEntityOfPage":{"@id":"https://argatech.com/studi-kasus/monitoring-galian-dalam-proyek-tod-dukuh-atas.html#webpage"},"author":{"@id":"https://argatech.com/#organization"},"publisher":{"@id":"https://argatech.com/#organization"}}]}</script>
+
+    <script src="../assets/js/main.js" defer></script>
+  </body>
+</html>

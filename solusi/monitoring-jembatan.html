@@ -1,0 +1,726 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Monitoring Jembatan | Fortuna Argatech</title>
+    <meta name="description" content="Rancangan solusi berbasis telemetry dan IIoT untuk pemantauan real-time yang presisi dan dapat ditindaklanjuti." />
+    <link rel="canonical" href="https://argatech.com/solusi/monitoring-jembatan.html" />
+    <meta name="robots" content="index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1" />
+    
+    <!-- Theme & App Config -->
+    <meta name="theme-color" content="#0284c7" />
+    <meta name="msapplication-TileColor" content="#0284c7" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+    <meta name="apple-mobile-web-app-title" content="Fortuna Argatech" />
+    
+    <!-- Favicon & App Icons -->
+    <link rel="icon" href="../assets/icons/favicon.ico" sizes="any" />
+    <link rel="icon" type="image/png" sizes="32x32" href="../assets/icons/favicon-32x32.png" />
+    <link rel="icon" type="image/png" sizes="16x16" href="../assets/icons/favicon-16x16.png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="../assets/icons/apple-touch-icon.png" />
+    <link rel="manifest" href="../assets/icons/site.webmanifest" />
+    
+    <!-- Open Graph -->
+    <meta property="og:type" content="article" />
+    <meta property="og:locale" content="id_ID" />
+    <meta property="og:site_name" content="Fortuna Argatech" />
+    <meta property="og:title" content="Monitoring Jembatan | Fortuna Argatech" />
+    <meta property="og:description" content="Rancangan solusi berbasis telemetry dan IIoT untuk pemantauan real-time yang presisi dan dapat ditindaklanjuti." />
+    <meta property="og:url" content="https://argatech.com/solusi/monitoring-jembatan.html" />
+    <meta property="og:image" content="https://argatech.com/assets/images/og-default.jpg" />
+    
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:site" content="@fortunaargatech" />
+    <meta name="twitter:title" content="Monitoring Jembatan | Fortuna Argatech" />
+    <meta name="twitter:description" content="Rancangan solusi berbasis telemetry dan IIoT untuk pemantauan real-time yang presisi dan dapat ditindaklanjuti." />
+    <meta name="twitter:image" content="https://argatech.com/assets/images/og-default.jpg" />
+    
+    <!-- Preconnect & Preload -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" />
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="../assets/css/app.css" />
+    
+    <!-- DNS Prefetch for potential external resources -->
+    <link rel="dns-prefetch" href="https://www.google-analytics.com" />
+  </head>
+  <body class="bg-slate-50 text-slate-900 antialiased">
+    <a href="#main-content" class="sr-only focus:not-sr-only focus:absolute focus:left-4 focus:top-4 focus:z-100 focus:rounded-md focus:bg-white focus:px-4 focus:py-2 focus:text-sm focus:font-semibold focus:text-brand-700">Langsung ke konten</a>
+
+    
+<header class="sticky top-0 z-50 border-b border-slate-200/80 bg-white/90 backdrop-blur-lg" data-site-header>
+  <div class="mx-auto flex w-full max-w-7xl items-center justify-between px-5 py-4 lg:px-8">
+    <a href="../index.html" class="flex items-center gap-3">
+      <img src="../assets/icons/logo-512x512.png" alt="Fortuna Argatech" class="h-10 w-10 rounded-xl object-contain" width="40" height="40" />
+      <div>
+        <p class="font-display text-sm tracking-[0.14em] text-slate-500">INDUSTRIAL INTELLIGENCE</p>
+        <p class="text-base font-semibold text-slate-900">Fortuna Argatech</p>
+      </div>
+    </a>
+
+    <nav class="hidden items-center gap-1 lg:flex" aria-label="Main navigation">
+      <a href="../index.html" class="rounded-full px-4 py-2 text-sm font-semibold transition-colors text-slate-600 hover:text-brand-700 hover:bg-slate-100">Beranda</a>
+<a href="../produk.html" class="rounded-full px-4 py-2 text-sm font-semibold transition-colors text-slate-600 hover:text-brand-700 hover:bg-slate-100">Produk</a>
+<a href="../solusi.html" class="rounded-full px-4 py-2 text-sm font-semibold transition-colors text-slate-600 hover:text-brand-700 hover:bg-slate-100">Solusi</a>
+<a href="../studi-kasus.html" class="rounded-full px-4 py-2 text-sm font-semibold transition-colors text-slate-600 hover:text-brand-700 hover:bg-slate-100">Kasus</a>
+<a href="../berita.html" class="rounded-full px-4 py-2 text-sm font-semibold transition-colors text-slate-600 hover:text-brand-700 hover:bg-slate-100">Berita</a>
+<a href="../dukungan.html" class="rounded-full px-4 py-2 text-sm font-semibold transition-colors text-slate-600 hover:text-brand-700 hover:bg-slate-100">Dukungan</a>
+<a href="../tentang-kami.html" class="rounded-full px-4 py-2 text-sm font-semibold transition-colors text-slate-600 hover:text-brand-700 hover:bg-slate-100">Tentang</a>
+<a href="../kontak.html" class="rounded-full px-4 py-2 text-sm font-semibold transition-colors text-slate-600 hover:text-brand-700 hover:bg-slate-100">Kontak</a>
+    </nav>
+
+    <a href="../kontak.html" class="hidden rounded-full border border-brand-700 px-4 py-2 text-sm font-semibold text-brand-700 transition-colors hover:bg-brand-700 hover:text-white lg:inline-flex">Konsultasi</a>
+
+    <button type="button" class="inline-flex h-11 w-11 items-center justify-center rounded-xl border border-slate-200 text-slate-700 lg:hidden" data-mobile-toggle aria-expanded="false" aria-controls="mobile-nav" aria-label="Buka navigasi">
+      <span class="sr-only">Buka navigasi</span>
+      <svg viewBox="0 0 24 24" class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round">
+        <path d="M4 7h16M4 12h16M4 17h16" />
+      </svg>
+    </button>
+  </div>
+
+  <div id="mobile-nav" class="hidden border-t border-slate-200 bg-white lg:hidden" data-mobile-nav>
+    <div class="mx-auto grid w-full max-w-7xl gap-1 px-5 py-4">
+      <a href="../index.html" class="rounded-xl px-4 py-3 text-sm font-semibold text-slate-700 hover:bg-slate-100 hover:text-brand-700">Beranda</a>
+<a href="../produk.html" class="rounded-xl px-4 py-3 text-sm font-semibold text-slate-700 hover:bg-slate-100 hover:text-brand-700">Produk</a>
+<a href="../solusi.html" class="rounded-xl px-4 py-3 text-sm font-semibold text-slate-700 hover:bg-slate-100 hover:text-brand-700">Solusi</a>
+<a href="../studi-kasus.html" class="rounded-xl px-4 py-3 text-sm font-semibold text-slate-700 hover:bg-slate-100 hover:text-brand-700">Kasus</a>
+<a href="../berita.html" class="rounded-xl px-4 py-3 text-sm font-semibold text-slate-700 hover:bg-slate-100 hover:text-brand-700">Berita</a>
+<a href="../dukungan.html" class="rounded-xl px-4 py-3 text-sm font-semibold text-slate-700 hover:bg-slate-100 hover:text-brand-700">Dukungan</a>
+<a href="../tentang-kami.html" class="rounded-xl px-4 py-3 text-sm font-semibold text-slate-700 hover:bg-slate-100 hover:text-brand-700">Tentang</a>
+<a href="../kontak.html" class="rounded-xl px-4 py-3 text-sm font-semibold text-slate-700 hover:bg-slate-100 hover:text-brand-700">Kontak</a>
+      <a href="../kontak.html" class="mt-2 inline-flex items-center justify-center rounded-xl bg-brand-700 px-4 py-3 text-sm font-semibold text-white">Hubungi Tim</a>
+    </div>
+  </div>
+</header>
+
+    <main id="main-content"><!-- Hero Banner with Solution Navigation -->
+<section class="relative h-[320px] overflow-hidden bg-gradient-to-br from-slate-900 via-brand-900 to-slate-800 lg:h-[380px]">
+  <div class="pointer-events-none absolute inset-0">
+    <div class="absolute inset-0 bg-grid opacity-20"></div>
+    <div class="absolute right-0 top-0 h-96 w-96 rounded-full bg-brand-400/20 blur-3xl"></div>
+  </div>
+  
+  <div class="relative flex h-full items-center">
+    <div class="mx-auto w-full max-w-7xl px-5 lg:px-8 py-2 lg:py-5">
+      <div class="flex flex-col gap-8 lg:flex-row lg:items-center lg:justify-between">
+        <!-- Left: Breadcrumb & Title -->
+        <div>
+          <nav class="flex items-center gap-2 text-sm text-white/80" aria-label="Breadcrumb">
+          <a href="../index.html" class="text-white/80 hover:text-white transition-colors">Beranda</a>
+          <span class="text-white/50">/</span>
+          <a href="../solusi.html" class="text-white/80 hover:text-white transition-colors">Solusi</a>
+          <span class="text-white/50">/</span>
+          <span class="text-white">Monitoring Jembatan</span>
+        </nav>
+          <h1 class="mt-6 font-display text-3xl font-bold text-white lg:text-4xl">Monitoring Jembatan</h1>
+        </div>
+        
+        <!-- Right: Solution Navigation -->
+        <nav class="flex flex-wrap gap-2" aria-label="Solution categories">
+          <a href="./monitoring-jembatan.html" class="rounded-full px-4 py-2 text-sm font-medium transition-colors bg-white text-brand-700 shadow-sm">Monitoring Jembatan</a>
+<a href="./monitoring-terowongan.html" class="rounded-full px-4 py-2 text-sm font-medium transition-colors bg-white/10 text-white/90 hover:bg-white/20">Monitoring Terowongan</a>
+<a href="./monitoring-longsor.html" class="rounded-full px-4 py-2 text-sm font-medium transition-colors bg-white/10 text-white/90 hover:bg-white/20">Monitoring Longsor</a>
+<a href="./monitoring-kereta-api.html" class="rounded-full px-4 py-2 text-sm font-medium transition-colors bg-white/10 text-white/90 hover:bg-white/20">Monitoring Kereta Api</a>
+<a href="./monitoring-galian-dalam.html" class="rounded-full px-4 py-2 text-sm font-medium transition-colors bg-white/10 text-white/90 hover:bg-white/20">Monitoring Galian Dalam</a>
+<a href="./monitoring-tambang.html" class="rounded-full px-4 py-2 text-sm font-medium transition-colors bg-white/10 text-white/90 hover:bg-white/20">Monitoring Tambang</a>
+        </nav>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Two-Column Layout: Main Content -->
+<section class="bg-white py-12 lg:py-16">
+  <div class="mx-auto w-full max-w-7xl px-5 lg:px-8">
+    
+    <!-- Section 1: Background & Overview -->
+    <div class="grid gap-10 lg:grid-cols-[2fr,1fr]">
+      <div>
+        <div class="prose prose-slate max-w-none" data-reveal>
+          <h2 class="text-2xl font-semibold text-slate-900">Latar Belakang Monitoring</h2>
+          <p class="mt-4 text-base leading-7 text-slate-600">Jembatan skala besar modern merupakan simpul penting dari arteri transportasi utama dan memiliki dampak signifikan terhadap perkembangan transportasi. Selama penggunaan jangka panjang, erosi lingkungan, penuaan material, peningkatan volume lalu lintas, dan meningkatnya jumlah kendaraan berat yang melintas telah menyebabkan kerusakan struktural dan degradasi fungsi. Akibatnya, kemampuan untuk menahan bencana alam berkurang, yang dapat menyebabkan kecelakaan katastrofik dalam kasus ekstrem.</p>
+          
+          <h2 class="mt-10 text-2xl font-semibold text-slate-900">Gambaran Sistem</h2>
+          <p class="mt-4 text-base leading-7 text-slate-600">Berdasarkan teknologi Internet of Things dan big data, sistem monitoring kesehatan jembatan otomatis melakukan pemantauan online jangka panjang terhadap struktur jembatan, menyimpan data monitoring di platform cloud, memahami status kesehatan jembatan secara real-time, dan melakukan penilaian kerusakan serta peringatan keselamatan tepat waktu.</p>
+        </div>
+      </div>
+      
+      <!-- Sidebar: Quick Info -->
+      <aside class="lg:sticky lg:top-24 lg:self-start">
+        <div class="card bg-slate-50 p-6" data-reveal>
+          <p class="text-xs font-semibold uppercase tracking-wide text-slate-500">Kategori Solusi</p>
+          <p class="mt-2 text-lg font-semibold text-slate-900">Monitoring Jembatan</p>
+          <div class="mt-6 flex flex-col gap-3">
+            <a href="../kontak.html" class="btn btn-primary w-full justify-center">Konsultasi Teknis</a>
+            <a href="../studi-kasus.html" class="btn btn-secondary w-full justify-center">Lihat Studi Kasus</a>
+          </div>
+        </div>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<!-- Section 2: Benefits / Key Features -->
+<section class="border-y border-slate-200 bg-slate-50 py-12 lg:py-16">
+  <div class="mx-auto w-full max-w-7xl px-5 lg:px-8">
+    <div class="text-center" data-reveal>
+      <p class="section-label">Keunggulan Sistem</p>
+      <h2 class="mt-4 text-2xl font-semibold text-slate-900 lg:text-3xl">Monitoring Jembatan Monitoring System</h2>
+      <p class="mx-auto mt-4 max-w-2xl text-base text-slate-600">Pemantauan kondisi struktural jembatan secara real-time untuk mencegah risiko potensial dan memastikan keselamatan lalu lintas.</p>
+    </div>
+    
+    <div class="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-3" data-stagger>
+      
+<article class="card p-6" data-reveal>
+  <div class="flex h-12 w-12 items-center justify-center rounded-xl bg-brand-100 text-brand-600">
+    <svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/></svg>
+  </div>
+  <h3 class="mt-4 text-lg font-semibold text-slate-900">Jaminan Keselamatan</h3>
+  <p class="mt-2 text-sm leading-6 text-slate-600">Deteksi dini cacat tersembunyi (settlement pondasi, atenuasi gaya kabel) untuk mencegah kegagalan struktural mendadak.</p>
+</article>
+
+<article class="card p-6" data-reveal>
+  <div class="flex h-12 w-12 items-center justify-center rounded-xl bg-brand-100 text-brand-600">
+    <svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z"/></svg>
+  </div>
+  <h3 class="mt-4 text-lg font-semibold text-slate-900">Keputusan Berbasis Data</h3>
+  <p class="mt-2 text-sm leading-6 text-slate-600">Formulasi rencana pemeliharaan presisi dan optimasi alokasi dana berdasarkan analitik.</p>
+</article>
+
+<article class="card p-6" data-reveal>
+  <div class="flex h-12 w-12 items-center justify-center rounded-xl bg-brand-100 text-brand-600">
+    <svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M15 17h5l-1.405-1.405A2.032 2.032 0 0118 14.158V11a6.002 6.002 0 00-4-5.659V5a2 2 0 10-4 0v.341C7.67 6.165 6 8.388 6 11v3.159c0 .538-.214 1.055-.595 1.436L4 17h5m6 0v1a3 3 0 11-6 0v-1m6 0H9"/></svg>
+  </div>
+  <h3 class="mt-4 text-lg font-semibold text-slate-900">Peringatan Dini</h3>
+  <p class="mt-2 text-sm leading-6 text-slate-600">Sistem peringatan multi-tingkat yang secara otomatis memicu alarm ketika data monitoring melebihi ambang batas yang ditentukan.</p>
+</article>
+
+<article class="card p-6" data-reveal>
+  <div class="flex h-12 w-12 items-center justify-center rounded-xl bg-brand-100 text-brand-600">
+    <svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2m-3 7h3m-3 4h3m-6-4h.01M9 16h.01"/></svg>
+  </div>
+  <h3 class="mt-4 text-lg font-semibold text-slate-900">Validasi Desain</h3>
+  <p class="mt-2 text-sm leading-6 text-slate-600">Validasi dan penyempurnaan standar desain jembatan dengan membandingkan data monitoring dengan model desain.</p>
+</article>
+
+<article class="card p-6" data-reveal>
+  <div class="flex h-12 w-12 items-center justify-center rounded-xl bg-brand-100 text-brand-600">
+    <svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+  </div>
+  <h3 class="mt-4 text-lg font-semibold text-slate-900">Perpanjangan Umur Pakai</h3>
+  <p class="mt-2 text-sm leading-6 text-slate-600">Penundaan degradasi material melalui pemeliharaan preventif.</p>
+</article>
+
+<article class="card p-6" data-reveal>
+  <div class="flex h-12 w-12 items-center justify-center rounded-xl bg-brand-100 text-brand-600">
+    <svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>
+  </div>
+  <h3 class="mt-4 text-lg font-semibold text-slate-900">Respon Darurat</h3>
+  <p class="mt-2 text-sm leading-6 text-slate-600">Penilaian struktural cepat pasca-bencana untuk memandu perbaikan dan kontrol lalu lintas.</p>
+</article>
+    </div>
+  </div>
+</section>
+
+<!-- Section 3: Monitoring Parameters Tables -->
+<section class="bg-white py-12 lg:py-16">
+  <div class="mx-auto w-full max-w-7xl px-5 lg:px-8">
+    <div class="text-center" data-reveal>
+      <p class="section-label">Parameter Monitoring</p>
+      <h2 class="mt-4 text-2xl font-semibold text-slate-900 lg:text-3xl">Kategori Monitoring yang Tercakup</h2>
+    </div>
+    
+    <div class="mt-12 space-y-10">
+      
+<div class="card overflow-hidden" data-reveal>
+  <div class="border-b border-slate-200 bg-slate-50 px-6 py-4">
+    <h3 class="text-lg font-semibold text-slate-900">Monitoring Lingkungan</h3>
+    <p class="mt-1 text-sm text-slate-600">Memantau dampak lingkungan jangka panjang pada struktur jembatan.</p>
+  </div>
+  <div class="overflow-x-auto">
+    <table class="w-full min-w-[600px]">
+      <thead>
+        <tr class="border-b border-slate-200 bg-slate-50/50">
+          <th class="px-4 py-3 text-left text-xs font-semibold uppercase tracking-wide text-slate-500">Parameter</th>
+          <th class="px-4 py-3 text-left text-xs font-semibold uppercase tracking-wide text-slate-500">Instrumen</th>
+          <th class="px-4 py-3 text-left text-xs font-semibold uppercase tracking-wide text-slate-500">Lokasi</th>
+        </tr>
+      </thead>
+      <tbody class="divide-y divide-slate-200">
+        
+          <tr class="hover:bg-slate-50">
+            <td class="px-4 py-3 text-sm font-medium text-slate-700">Suhu</td>
+            <td class="px-4 py-3 text-sm text-slate-600">Hygrothermograph / Sensor terintegrasi</td>
+            <td class="px-4 py-3 text-sm text-slate-600">Pelat atas dan bawah girder utama, permukaan pier</td>
+          </tr>
+
+          <tr class="hover:bg-slate-50">
+            <td class="px-4 py-3 text-sm font-medium text-slate-700">Kecepatan Angin</td>
+            <td class="px-4 py-3 text-sm text-slate-600">Anemometer Mekanik / Ultrasonik</td>
+            <td class="px-4 py-3 text-sm text-slate-600">Puncak menara jembatan, titik tengah bentang utama</td>
+          </tr>
+
+          <tr class="hover:bg-slate-50">
+            <td class="px-4 py-3 text-sm font-medium text-slate-700">Kelembaban</td>
+            <td class="px-4 py-3 text-sm text-slate-600">Hygrometer / CI⁻ Tester</td>
+            <td class="px-4 py-3 text-sm text-slate-600">Pagar pengaman, pondasi pier, bawah girder utama</td>
+          </tr>
+
+          <tr class="hover:bg-slate-50">
+            <td class="px-4 py-3 text-sm font-medium text-slate-700">Curah Hujan</td>
+            <td class="px-4 py-3 text-sm text-slate-600">Rain gauge tipping-bucket</td>
+            <td class="px-4 py-3 text-sm text-slate-600">Lokasi terbuka yang tidak terhalang</td>
+          </tr>
+      </tbody>
+    </table>
+  </div>
+</div>
+
+<div class="card overflow-hidden" data-reveal>
+  <div class="border-b border-slate-200 bg-slate-50 px-6 py-4">
+    <h3 class="text-lg font-semibold text-slate-900">Monitoring Deformasi</h3>
+    <p class="mt-1 text-sm text-slate-600">Melacak perubahan geometris jembatan secara real-time (settlement, defleksi, kemiringan).</p>
+  </div>
+  <div class="overflow-x-auto">
+    <table class="w-full min-w-[600px]">
+      <thead>
+        <tr class="border-b border-slate-200 bg-slate-50/50">
+          <th class="px-4 py-3 text-left text-xs font-semibold uppercase tracking-wide text-slate-500">Parameter</th>
+          <th class="px-4 py-3 text-left text-xs font-semibold uppercase tracking-wide text-slate-500">Instrumen</th>
+          <th class="px-4 py-3 text-left text-xs font-semibold uppercase tracking-wide text-slate-500">Lokasi</th>
+        </tr>
+      </thead>
+      <tbody class="divide-y divide-slate-200">
+        
+          <tr class="hover:bg-slate-50">
+            <td class="px-4 py-3 text-sm font-medium text-slate-700">Settlement</td>
+            <td class="px-4 py-3 text-sm text-slate-600">GNSS / Machine Vision</td>
+            <td class="px-4 py-3 text-sm text-slate-600">Pier jembatan, menara jembatan</td>
+          </tr>
+
+          <tr class="hover:bg-slate-50">
+            <td class="px-4 py-3 text-sm font-medium text-slate-700">Defleksi</td>
+            <td class="px-4 py-3 text-sm text-slate-600">Liquid Leveling / Photoelectric Deflectometer</td>
+            <td class="px-4 py-3 text-sm text-slate-600">Dek jembatan</td>
+          </tr>
+
+          <tr class="hover:bg-slate-50">
+            <td class="px-4 py-3 text-sm font-medium text-slate-700">Inklinasi/Kemiringan</td>
+            <td class="px-4 py-3 text-sm text-slate-600">Tiltmeter</td>
+            <td class="px-4 py-3 text-sm text-slate-600">Puncak pier, mid-span girder utama</td>
+          </tr>
+
+          <tr class="hover:bg-slate-50">
+            <td class="px-4 py-3 text-sm font-medium text-slate-700">Deformasi Relatif</td>
+            <td class="px-4 py-3 text-sm text-slate-600">Displacement Sensor / Crack Meter</td>
+            <td class="px-4 py-3 text-sm text-slate-600">Abutment jembatan, expansion joint</td>
+          </tr>
+      </tbody>
+    </table>
+  </div>
+</div>
+
+<div class="card overflow-hidden" data-reveal>
+  <div class="border-b border-slate-200 bg-slate-50 px-6 py-4">
+    <h3 class="text-lg font-semibold text-slate-900">Monitoring Stress/Strain</h3>
+    <p class="mt-1 text-sm text-slate-600">Mengukur langsung keadaan tegangan komponen kritis.</p>
+  </div>
+  <div class="overflow-x-auto">
+    <table class="w-full min-w-[600px]">
+      <thead>
+        <tr class="border-b border-slate-200 bg-slate-50/50">
+          <th class="px-4 py-3 text-left text-xs font-semibold uppercase tracking-wide text-slate-500">Parameter</th>
+          <th class="px-4 py-3 text-left text-xs font-semibold uppercase tracking-wide text-slate-500">Instrumen</th>
+          <th class="px-4 py-3 text-left text-xs font-semibold uppercase tracking-wide text-slate-500">Lokasi</th>
+        </tr>
+      </thead>
+      <tbody class="divide-y divide-slate-200">
+        
+          <tr class="hover:bg-slate-50">
+            <td class="px-4 py-3 text-sm font-medium text-slate-700">Strain Beton</td>
+            <td class="px-4 py-3 text-sm text-slate-600">Vibrating Wire / FBG Strain Gauge</td>
+            <td class="px-4 py-3 text-sm text-slate-600">Badan girder, menara, pier</td>
+          </tr>
+
+          <tr class="hover:bg-slate-50">
+            <td class="px-4 py-3 text-sm font-medium text-slate-700">Tegangan Rebar</td>
+            <td class="px-4 py-3 text-sm text-slate-600">Rebar stress gauge</td>
+            <td class="px-4 py-3 text-sm text-slate-600">Zona anchorage prestressed</td>
+          </tr>
+
+          <tr class="hover:bg-slate-50">
+            <td class="px-4 py-3 text-sm font-medium text-slate-700">Gaya Kabel</td>
+            <td class="px-4 py-3 text-sm text-slate-600">Metode Vibrasi / Magnetic Flux / mmWave Radar</td>
+            <td class="px-4 py-3 text-sm text-slate-600">Bagian kabel yang terekspos</td>
+          </tr>
+
+          <tr class="hover:bg-slate-50">
+            <td class="px-4 py-3 text-sm font-medium text-slate-700">Tegangan Bearing</td>
+            <td class="px-4 py-3 text-sm text-slate-600">Vibrating Wire / FBG Strain Gauge</td>
+            <td class="px-4 py-3 text-sm text-slate-600">Lokasi bearing di bawah support girder</td>
+          </tr>
+      </tbody>
+    </table>
+  </div>
+</div>
+
+<div class="card overflow-hidden" data-reveal>
+  <div class="border-b border-slate-200 bg-slate-50 px-6 py-4">
+    <h3 class="text-lg font-semibold text-slate-900">Monitoring Getaran</h3>
+    <p class="mt-1 text-sm text-slate-600">Mendiagnosis degradasi kekakuan struktural melalui perubahan karakteristik dinamis.</p>
+  </div>
+  <div class="overflow-x-auto">
+    <table class="w-full min-w-[600px]">
+      <thead>
+        <tr class="border-b border-slate-200 bg-slate-50/50">
+          <th class="px-4 py-3 text-left text-xs font-semibold uppercase tracking-wide text-slate-500">Parameter</th>
+          <th class="px-4 py-3 text-left text-xs font-semibold uppercase tracking-wide text-slate-500">Instrumen</th>
+          <th class="px-4 py-3 text-left text-xs font-semibold uppercase tracking-wide text-slate-500">Lokasi</th>
+        </tr>
+      </thead>
+      <tbody class="divide-y divide-slate-200">
+        
+          <tr class="hover:bg-slate-50">
+            <td class="px-4 py-3 text-sm font-medium text-slate-700">Akselerasi Getaran</td>
+            <td class="px-4 py-3 text-sm text-slate-600">Accelerometer / Vibration Sensor</td>
+            <td class="px-4 py-3 text-sm text-slate-600">Menara, pier, badan jembatan</td>
+          </tr>
+
+          <tr class="hover:bg-slate-50">
+            <td class="px-4 py-3 text-sm font-medium text-slate-700">Respons Frekuensi</td>
+            <td class="px-4 py-3 text-sm text-slate-600">Accelerometer / Vibration Sensor</td>
+            <td class="px-4 py-3 text-sm text-slate-600">Menara, pier, badan jembatan</td>
+          </tr>
+
+          <tr class="hover:bg-slate-50">
+            <td class="px-4 py-3 text-sm font-medium text-slate-700">Deformasi Dinamis</td>
+            <td class="px-4 py-3 text-sm text-slate-600">Deformation Radar</td>
+            <td class="px-4 py-3 text-sm text-slate-600">Girder utama, pier, dekat expansion joint</td>
+          </tr>
+
+          <tr class="hover:bg-slate-50">
+            <td class="px-4 py-3 text-sm font-medium text-slate-700">Ground Motion Seismik</td>
+            <td class="px-4 py-3 text-sm text-slate-600">Seismic recorder / Low-freq vibration sensor</td>
+            <td class="px-4 py-3 text-sm text-slate-600">Dekat site jembatan (formasi geologis stabil)</td>
+          </tr>
+      </tbody>
+    </table>
+  </div>
+</div>
+    </div>
+  </div>
+</section>
+
+<!-- Section 4: System Functions -->
+<section class="border-y border-slate-200 bg-slate-50 py-12 lg:py-16">
+  <div class="mx-auto w-full max-w-7xl px-5 lg:px-8">
+    <div class="text-center" data-reveal>
+      <p class="section-label">Fungsi Platform</p>
+      <h2 class="mt-4 text-2xl font-semibold text-slate-900 lg:text-3xl">Fitur Sistem Monitoring</h2>
+    </div>
+    
+    <div class="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4" data-stagger>
+      
+<article class="card p-5" data-reveal>
+  <div class="flex items-start gap-4">
+    <div class="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg bg-brand-100 text-brand-600">
+      <svg class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M4 5a1 1 0 011-1h14a1 1 0 011 1v2a1 1 0 01-1 1H5a1 1 0 01-1-1V5zM4 13a1 1 0 011-1h6a1 1 0 011 1v6a1 1 0 01-1 1H5a1 1 0 01-1-1v-6zM16 13a1 1 0 011-1h2a1 1 0 011 1v6a1 1 0 01-1 1h-2a1 1 0 01-1-1v-6z"/></svg>
+    </div>
+    <div>
+      <h3 class="font-semibold text-slate-900">Data Dashboard</h3>
+      <p class="mt-1 text-sm leading-6 text-slate-600">Dashboard data yang dikustomisasi untuk memenuhi kebutuhan pelanggan dan menampilkan berbagai informasi data.</p>
+    </div>
+  </div>
+</article>
+
+<article class="card p-5" data-reveal>
+  <div class="flex items-start gap-4">
+    <div class="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg bg-brand-100 text-brand-600">
+      <svg class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"/><path stroke-linecap="round" stroke-linejoin="round" d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z"/></svg>
+    </div>
+    <div>
+      <h3 class="font-semibold text-slate-900">Monitoring Real-time</h3>
+      <p class="mt-1 text-sm leading-6 text-slate-600">Pemantauan real-time tanpa gangguan 24 jam.</p>
+    </div>
+  </div>
+</article>
+
+<article class="card p-5" data-reveal>
+  <div class="flex items-start gap-4">
+    <div class="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg bg-brand-100 text-brand-600">
+      <svg class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-3L13.732 4c-.77-1.333-2.694-1.333-3.464 0L3.34 16c-.77 1.333.192 3 1.732 3z"/></svg>
+    </div>
+    <div>
+      <h3 class="font-semibold text-slate-900">Peringatan Dini</h3>
+      <p class="mt-1 text-sm leading-6 text-slate-600">Peringatan dibagi menjadi tiga level berdasarkan rentang indikator monitoring untuk manajemen proses.</p>
+    </div>
+  </div>
+</article>
+
+<article class="card p-5" data-reveal>
+  <div class="flex items-start gap-4">
+    <div class="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg bg-brand-100 text-brand-600">
+      <svg class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M7 12l3-3 3 3 4-4M8 21l4-4 4 4M3 4h18M4 4h16v12a1 1 0 01-1 1H5a1 1 0 01-1-1V4z"/></svg>
+    </div>
+    <div>
+      <h3 class="font-semibold text-slate-900">Analisis Data</h3>
+      <p class="mt-1 text-sm leading-6 text-slate-600">Berbagai metode analisis termasuk analisis komparatif, korelasi, domain waktu, dan domain frekuensi.</p>
+    </div>
+  </div>
+</article>
+
+<article class="card p-5" data-reveal>
+  <div class="flex items-start gap-4">
+    <div class="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg bg-brand-100 text-brand-600">
+      <svg class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M10.325 4.317c.426-1.756 2.924-1.756 3.35 0a1.724 1.724 0 002.573 1.066c1.543-.94 3.31.826 2.37 2.37a1.724 1.724 0 001.065 2.572c1.756.426 1.756 2.924 0 3.35a1.724 1.724 0 00-1.066 2.573c.94 1.543-.826 3.31-2.37 2.37a1.724 1.724 0 00-2.572 1.065c-.426 1.756-2.924 1.756-3.35 0a1.724 1.724 0 00-2.573-1.066c-1.543.94-3.31-.826-2.37-2.37a1.724 1.724 0 00-1.065-2.572c-1.756-.426-1.756-2.924 0-3.35a1.724 1.724 0 001.066-2.573c-.94-1.543.826-3.31 2.37-2.37.996.608 2.296.07 2.572-1.065z"/><path stroke-linecap="round" stroke-linejoin="round" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+    </div>
+    <div>
+      <h3 class="font-semibold text-slate-900">Inspeksi & Pemeliharaan</h3>
+      <p class="mt-1 text-sm leading-6 text-slate-600">Pengembangan rencana inspeksi, pencatatan, perbaikan, dan pemeliharaan bagian yang rusak.</p>
+    </div>
+  </div>
+</article>
+
+<article class="card p-5" data-reveal>
+  <div class="flex items-start gap-4">
+    <div class="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg bg-brand-100 text-brand-600">
+      <svg class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M9 17v-2m3 2v-4m3 4v-6m2 10H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/></svg>
+    </div>
+    <div>
+      <h3 class="font-semibold text-slate-900">Pembuatan Laporan</h3>
+      <p class="mt-1 text-sm leading-6 text-slate-600">Pembuatan laporan otomatis berdasarkan template yang dikustomisasi.</p>
+    </div>
+  </div>
+</article>
+
+<article class="card p-5" data-reveal>
+  <div class="flex items-start gap-4">
+    <div class="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg bg-brand-100 text-brand-600">
+      <svg class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/></svg>
+    </div>
+    <div>
+      <h3 class="font-semibold text-slate-900">Penilaian Keselamatan</h3>
+      <p class="mt-1 text-sm leading-6 text-slate-600">Kombinasi data inspeksi, monitoring, dan deteksi untuk skor keselamatan keseluruhan struktur.</p>
+    </div>
+  </div>
+</article>
+    </div>
+  </div>
+</section>
+
+<!-- Section 5: Standards & Regulations -->
+<section class="bg-white py-12 lg:py-16">
+  <div class="mx-auto w-full max-w-7xl px-5 lg:px-8">
+    <div class="text-center" data-reveal>
+      <p class="section-label">Dasar Desain</p>
+      <h2 class="mt-4 text-2xl font-semibold text-slate-900 lg:text-3xl">Standar & Regulasi Terkait</h2>
+    </div>
+    
+    <div class="mt-10 overflow-x-auto" data-reveal>
+      <table class="w-full min-w-[600px] border-collapse">
+        <thead>
+          <tr class="border-b border-slate-200 bg-slate-50">
+            <th class="px-4 py-3 text-left text-sm font-semibold text-slate-700">Kode Standar</th>
+            <th class="px-4 py-3 text-left text-sm font-semibold text-slate-700">Deskripsi</th>
+          </tr>
+        </thead>
+        <tbody class="divide-y divide-slate-200">
+          
+<tr class="hover:bg-slate-50">
+  <td class="px-4 py-3 text-sm font-medium text-slate-700">GB 55018-2021</td>
+  <td class="px-4 py-3 text-sm text-slate-600">Kode untuk Survei Teknik</td>
+</tr>
+
+<tr class="hover:bg-slate-50">
+  <td class="px-4 py-3 text-sm font-medium text-slate-700">GB 50068-2018</td>
+  <td class="px-4 py-3 text-sm text-slate-600">Standar Unified untuk Desain Keandalan Struktur Bangunan</td>
+</tr>
+
+<tr class="hover:bg-slate-50">
+  <td class="px-4 py-3 text-sm font-medium text-slate-700">GB 50007-2011</td>
+  <td class="px-4 py-3 text-sm text-slate-600">Kode untuk Desain Pondasi Bangunan</td>
+</tr>
+
+<tr class="hover:bg-slate-50">
+  <td class="px-4 py-3 text-sm font-medium text-slate-700">GB 50497-2019</td>
+  <td class="px-4 py-3 text-sm text-slate-600">Kode untuk Pengukuran Monitoring Teknik Geoteknik</td>
+</tr>
+
+<tr class="hover:bg-slate-50">
+  <td class="px-4 py-3 text-sm font-medium text-slate-700">JTG/T 3360-02-2019</td>
+  <td class="px-4 py-3 text-sm text-slate-600">Spesifikasi Teknis untuk Monitoring Lereng Jalan Raya</td>
+</tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<!-- Section 6: Related Cases -->
+<section class="border-t border-slate-200 bg-slate-50 py-12 lg:py-16">
+  <div class="mx-auto w-full max-w-7xl px-5 lg:px-8">
+    <div class="text-center" data-reveal>
+      <p class="section-label">Studi Kasus</p>
+      <h2 class="mt-4 text-2xl font-semibold text-slate-900 lg:text-3xl">Proyek Terkait</h2>
+    </div>
+    
+    <div class="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-3" data-stagger>
+      
+<article class="card card-hover overflow-hidden" data-reveal>
+  <div class="aspect-video bg-gradient-to-br from-slate-100 to-slate-200">
+    <div class="flex h-full items-center justify-center">
+      <svg class="h-12 w-12 text-slate-400" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1">
+        <path stroke-linecap="round" stroke-linejoin="round" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4"/>
+      </svg>
+    </div>
+  </div>
+  <div class="p-5">
+    <p class="text-xs font-semibold uppercase tracking-wide text-brand-600">Pertambangan</p>
+    <h3 class="mt-2 text-lg font-semibold text-slate-900">Slope Monitoring Multi-Pit</h3>
+    <p class="mt-2 text-sm leading-6 text-slate-600">Integrasi sensor geoteknik dan command center untuk memonitor perubahan lereng secara real-time lintas pit.</p>
+    <div class="mt-4">
+      <a href="../studi-kasus.html" class="ui-link text-sm">Lihat Detail →</a>
+    </div>
+  </div>
+</article>
+
+<article class="card card-hover overflow-hidden" data-reveal>
+  <div class="aspect-video bg-gradient-to-br from-slate-100 to-slate-200">
+    <div class="flex h-full items-center justify-center">
+      <svg class="h-12 w-12 text-slate-400" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1">
+        <path stroke-linecap="round" stroke-linejoin="round" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4"/>
+      </svg>
+    </div>
+  </div>
+  <div class="p-5">
+    <p class="text-xs font-semibold uppercase tracking-wide text-brand-600">Lingkungan Industri</p>
+    <h3 class="mt-2 text-lg font-semibold text-slate-900">SPARING Compliance Automation</h3>
+    <p class="mt-2 text-sm leading-6 text-slate-600">Telemetry kualitas air limbah dengan pelaporan digital untuk menjaga SLA kepatuhan harian.</p>
+    <div class="mt-4">
+      <a href="../studi-kasus.html" class="ui-link text-sm">Lihat Detail →</a>
+    </div>
+  </div>
+</article>
+
+<article class="card card-hover overflow-hidden" data-reveal>
+  <div class="aspect-video bg-gradient-to-br from-slate-100 to-slate-200">
+    <div class="flex h-full items-center justify-center">
+      <svg class="h-12 w-12 text-slate-400" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1">
+        <path stroke-linecap="round" stroke-linejoin="round" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4"/>
+      </svg>
+    </div>
+  </div>
+  <div class="p-5">
+    <p class="text-xs font-semibold uppercase tracking-wide text-brand-600">Kebencanaan</p>
+    <h3 class="mt-2 text-lg font-semibold text-slate-900">Flood Early Warning Network</h3>
+    <p class="mt-2 text-sm leading-6 text-slate-600">Konsolidasi data hujan, tinggi muka air, dan trigger peringatan untuk percepatan koordinasi lapangan.</p>
+    <div class="mt-4">
+      <a href="../studi-kasus.html" class="ui-link text-sm">Lihat Detail →</a>
+    </div>
+  </div>
+</article>
+    </div>
+    
+    <div class="mt-10 text-center" data-reveal>
+      <a href="../studi-kasus.html" class="btn btn-secondary">Lihat Semua Studi Kasus</a>
+    </div>
+  </div>
+</section>
+
+<!-- CTA Section -->
+<section class="bg-white py-12 lg:py-16">
+  <div class="mx-auto w-full max-w-7xl px-5 lg:px-8">
+    <div class="card card-dark p-8 lg:p-12" data-reveal>
+      <div class="grid gap-8 lg:grid-cols-2 lg:items-center">
+        <div>
+          <p class="text-xs font-semibold uppercase tracking-wide text-brand-300">Siap Mulai?</p>
+          <h2 class="mt-3 text-2xl font-semibold text-white lg:text-3xl">Konsultasikan Kebutuhan Monitoring Jembatan Monitoring Anda</h2>
+          <p class="mt-4 text-base leading-7 text-slate-300">
+            Tim teknis kami siap membantu merancang sistem monitoring yang sesuai dengan parameter site dan kebutuhan operasional Anda.
+          </p>
+        </div>
+        <div class="flex flex-wrap gap-3 lg:justify-end">
+          <a href="../kontak.html" class="btn btn-primary">Hubungi Tim Teknis</a>
+          <a href="../solusi.html" class="btn border border-white/20 bg-transparent text-white hover:bg-white/10">Lihat Solusi Lain</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+    
+<footer class="mt-20 border-t border-slate-800 bg-slate-950">
+  <div class="mx-auto w-full max-w-7xl px-5 py-12 lg:px-8 lg:py-16">
+    <!-- Footer Main Grid -->
+    <div class="grid gap-12 md:grid-cols-2 lg:grid-cols-4">
+      <!-- Brand Column -->
+      <div class="lg:col-span-2">
+        <div class="flex items-center gap-3">
+          <img src="../assets/icons/logo-512x512.png" alt="Fortuna Argatech" class="h-10 w-10 rounded-xl object-contain" width="40" height="40" />
+          <div>
+            <p class="font-display text-xs font-semibold uppercase tracking-widest text-brand-400">Industrial Intelligence</p>
+            <p class="text-lg font-semibold text-white">Fortuna Argatech</p>
+          </div>
+        </div>
+        <p class="mt-6 max-w-md text-sm leading-relaxed text-slate-400">Fortuna Argatech adalah perusahaan teknologi yang berfokus pada implementasi solusi digitalisasi industri, sistem telemetry canggih, dan integrasi Industrial Internet of Things untuk meningkatkan efisiensi operasional, akurasi data, serta pengambilan keputusan berbasis analitik.</p>
+        <!-- Social Links Placeholder -->
+        <div class="mt-6 flex items-center gap-4">
+          <a href="https://www.linkedin.com/company/cv-fortuna-argatech" class="flex h-9 w-9 items-center justify-center rounded-lg bg-slate-800 text-slate-400 transition-colors hover:bg-slate-700 hover:text-white" aria-label="LinkedIn">
+            <svg class="h-4 w-4" fill="currentColor" viewBox="0 0 24 24"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg>
+          </a>
+          <a href="https://www.youtube.com/@FortunaArgatech" class="flex h-9 w-9 items-center justify-center rounded-lg bg-slate-800 text-slate-400 transition-colors hover:bg-slate-700 hover:text-white" aria-label="YouTube">
+            <svg class="h-4 w-4" fill="currentColor" viewBox="0 0 24 24"><path d="M19.615 3.184c-3.604-.246-11.631-.245-15.23 0-3.897.266-4.356 2.62-4.385 8.816.029 6.185.484 8.549 4.385 8.816 3.6.245 11.626.246 15.23 0 3.897-.266 4.356-2.62 4.385-8.816-.029-6.185-.484-8.549-4.385-8.816zm-10.615 12.816v-8l8 3.993-8 4.007z"/></svg>
+          </a>
+          <a href="mailto:sales@argatech.com" class="flex h-9 w-9 items-center justify-center rounded-lg bg-slate-800 text-slate-400 transition-colors hover:bg-slate-700 hover:text-white" aria-label="Email">
+            <svg class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <!-- Navigation Column -->
+      <div>
+        <h3 class="text-sm font-semibold uppercase tracking-wider text-white">Navigasi</h3>
+        <nav class="mt-4 flex flex-col gap-3" aria-label="Footer navigation">
+        <a href="../index.html" class="block text-sm text-slate-400 transition-colors hover:text-white">Beranda</a>
+        <a href="../produk.html" class="block text-sm text-slate-400 transition-colors hover:text-white">Produk</a>
+        <a href="../solusi.html" class="block text-sm text-slate-400 transition-colors hover:text-white">Solusi</a>
+        <a href="../studi-kasus.html" class="block text-sm text-slate-400 transition-colors hover:text-white">Kasus</a>
+        <a href="../berita.html" class="block text-sm text-slate-400 transition-colors hover:text-white">Berita</a>
+        <a href="../dukungan.html" class="block text-sm text-slate-400 transition-colors hover:text-white">Dukungan</a>
+        <a href="../tentang-kami.html" class="block text-sm text-slate-400 transition-colors hover:text-white">Tentang</a>
+        <a href="../kontak.html" class="block text-sm text-slate-400 transition-colors hover:text-white">Kontak</a>
+        </nav>
+      </div>
+
+      <!-- Contact Column -->
+      <div>
+        <h3 class="text-sm font-semibold uppercase tracking-wider text-white">Kontak</h3>
+        <address class="mt-4 flex flex-col gap-3 not-italic">
+          <p class="text-sm leading-relaxed text-slate-400">Jl. Nangka Raya No.10A, Kayuringin Jaya, Bekasi Selatan, Jawa Barat</p>
+          <a href="mailto:sales@argatech.com" class="text-sm text-slate-400 transition-colors hover:text-white">sales@argatech.com</a>
+          <a href="tel:+622189462619" class="text-sm text-slate-400 transition-colors hover:text-white">+62 21 89462619</a>
+        </address>
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer Bottom -->
+  <div class="border-t border-slate-800/50">
+    <div class="mx-auto flex w-full max-w-7xl flex-col items-center justify-between gap-4 px-5 py-6 text-center md:flex-row md:text-left lg:px-8">
+      <p class="text-xs text-slate-500">&copy; 2026 Fortuna Argatech. Semua hak cipta dilindungi.</p>
+      <p class="text-xs text-slate-600">Dibangun dengan semantic HTML, Tailwind CSS, dan JavaScript.</p>
+    </div>
+  </div>
+</footer>
+
+    <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://argatech.com/#organization","name":"Fortuna Argatech","url":"https://argatech.com/","email":"mailto:sales@argatech.com","telephone":"+622189462619"},{"@type":"WebSite","@id":"https://argatech.com/#website","url":"https://argatech.com/","name":"Fortuna Argatech","inLanguage":"id-ID"},{"@type":"BreadcrumbList","@id":"https://argatech.com/solusi/monitoring-jembatan.html#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Beranda","item":"https://argatech.com/"},{"@type":"ListItem","position":2,"name":"Solusi","item":"https://argatech.com/solusi.html"},{"@type":"ListItem","position":3,"name":"Monitoring Jembatan","item":"https://argatech.com/solusi/monitoring-jembatan.html"}]},{"@type":"WebPage","@id":"https://argatech.com/solusi/monitoring-jembatan.html#webpage","url":"https://argatech.com/solusi/monitoring-jembatan.html","name":"Monitoring Jembatan","description":"Rancangan solusi berbasis telemetry dan IIoT untuk pemantauan real-time yang presisi dan dapat ditindaklanjuti.","inLanguage":"id-ID","isPartOf":{"@id":"https://argatech.com/#website"},"breadcrumb":{"@id":"https://argatech.com/solusi/monitoring-jembatan.html#breadcrumb"}},{"@type":"Article","headline":"Monitoring Jembatan","mainEntityOfPage":{"@id":"https://argatech.com/solusi/monitoring-jembatan.html#webpage"},"author":{"@id":"https://argatech.com/#organization"},"publisher":{"@id":"https://argatech.com/#organization"}}]}</script>
+
+    <script src="../assets/js/main.js" defer></script>
+  </body>
+</html>

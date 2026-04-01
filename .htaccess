@@ -1,0 +1,249 @@
+# ============================================
+# Fortuna Argatech - Apache Configuration
+# ============================================
+
+# Enable rewrite engine
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+    RewriteBase /
+    
+    # Force HTTPS (enabled for production)
+    RewriteCond %{HTTPS} off
+    RewriteRule ^(.*)$ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
+    
+    # Force www (optional - uncomment if needed)
+    # RewriteCond %{HTTP_HOST} !^www\. [NC]
+    # RewriteRule ^(.*)$ https://www.%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
+    
+    # ============================================
+    # 301 Redirects: Old URLs to New SEO-friendly URLs
+    # ============================================
+    
+    # Landing Pages
+    RewriteRule ^cpzx_2\.html$ /produk.html [R=301,L]
+    RewriteRule ^cpzx\.html$ /produk.html [R=301,L]
+    RewriteRule ^jjfa_1\.html$ /solusi.html [R=301,L]
+    RewriteRule ^gcal\.html$ /studi-kasus.html [R=301,L]
+    RewriteRule ^gcal/1\.html$ /studi-kasus.html [R=301,L]
+    RewriteRule ^gcal/2\.html$ /studi-kasus.html [R=301,L]
+    RewriteRule ^fwyzc\.html$ /dukungan.html [R=301,L]
+    RewriteRule ^fwyzc/1\.html$ /dukungan/video-demo.html [R=301,L]
+    RewriteRule ^fwyzc/2\.html$ /dukungan.html [R=301,L]
+    RewriteRule ^news\.html$ /berita.html [R=301,L]
+    RewriteRule ^about\.html$ /tentang-kami.html [R=301,L]
+    RewriteRule ^Contacts\.html$ /kontak.html [R=301,L]
+    RewriteRule ^Download\.html$ /dukungan/unduhan.html [R=301,L]
+    RewriteRule ^globalSearch\.html$ /cari.html [R=301,L]
+    RewriteRule ^successfully\.html$ /sukses.html [R=301,L]
+    RewriteRule ^taglist\.html$ /produk.html [R=301,L]
+    
+    # News Categories
+    RewriteRule ^news/1\.html$ /berita/kategori/industri.html [R=301,L]
+    RewriteRule ^news/2\.html$ /berita/kategori/perusahaan.html [R=301,L]
+    
+    # Product Categories (generic redirect to main category page)
+    RewriteRule ^cpzx/(.+)\.html$ /produk.html [R=301,L]
+    
+    # Product Details (redirect to main products page - specific product URLs changed)
+    RewriteRule ^cpzx_1/(.+)\.html$ /produk.html [R=301,L]
+    
+    # Solution Details (redirect to main solutions page)
+    RewriteRule ^jjfa/(.+)\.html$ /solusi.html [R=301,L]
+    
+    # Case Details (redirect to main cases page)
+    RewriteRule ^gcal_1/(.+)\.html$ /studi-kasus.html [R=301,L]
+    
+    # News Articles (redirect to main news page)
+    RewriteRule ^news_1/(.+)\.html$ /berita.html [R=301,L]
+    
+    # Tag Details (redirect to products)
+    RewriteRule ^tagdetail/(.+)\.html$ /produk.html [R=301,L]
+    
+    # ============================================
+    
+    # Remove trailing slash
+    RewriteCond %{REQUEST_FILENAME} !-d
+    RewriteRule ^(.*)/$ /$1 [L,R=301]
+    
+    # Handle 404
+    ErrorDocument 404 /404.html
+</IfModule>
+
+# ============================================
+# Security Headers
+# ============================================
+<IfModule mod_headers.c>
+    # Prevent MIME type sniffing
+    Header always set X-Content-Type-Options "nosniff"
+    
+    # XSS Protection (legacy, but still useful for older browsers)
+    Header always set X-XSS-Protection "1; mode=block"
+    
+    # Clickjacking protection
+    Header always set X-Frame-Options "SAMEORIGIN"
+    
+    # Referrer Policy
+    Header always set Referrer-Policy "strict-origin-when-cross-origin"
+    
+    # Permissions Policy (disable unused browser features)
+    Header always set Permissions-Policy "geolocation=(), microphone=(), camera=(), payment=(), usb=(), magnetometer=(), gyroscope=(), accelerometer=()"
+    
+    # HTTP Strict Transport Security (HSTS)
+    # Forces HTTPS for 1 year, includes subdomains
+    # IMPORTANT: Only enable after confirming HTTPS works correctly
+    Header always set Strict-Transport-Security "max-age=31536000; includeSubDomains; preload"
+    
+    # Content Security Policy (CSP)
+    # Allows: self, inline styles/scripts (for Tailwind & Alpine), Google Fonts, images from any HTTPS
+    Header always set Content-Security-Policy "default-src 'self'; script-src 'self' 'unsafe-inline' 'unsafe-eval'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https:; connect-src 'self'; frame-ancestors 'self'; form-action 'self'; base-uri 'self'; object-src 'none'"
+</IfModule>
+
+# ============================================
+# Compression
+# ============================================
+<IfModule mod_deflate.c>
+    # Compress HTML, CSS, JavaScript, Text, XML and fonts
+    AddOutputFilterByType DEFLATE application/javascript
+    AddOutputFilterByType DEFLATE application/json
+    AddOutputFilterByType DEFLATE application/rss+xml
+    AddOutputFilterByType DEFLATE application/vnd.ms-fontobject
+    AddOutputFilterByType DEFLATE application/x-font-ttf
+    AddOutputFilterByType DEFLATE application/x-javascript
+    AddOutputFilterByType DEFLATE application/xhtml+xml
+    AddOutputFilterByType DEFLATE application/xml
+    AddOutputFilterByType DEFLATE font/opentype
+    AddOutputFilterByType DEFLATE font/otf
+    AddOutputFilterByType DEFLATE font/ttf
+    AddOutputFilterByType DEFLATE image/svg+xml
+    AddOutputFilterByType DEFLATE image/x-icon
+    AddOutputFilterByType DEFLATE text/css
+    AddOutputFilterByType DEFLATE text/html
+    AddOutputFilterByType DEFLATE text/javascript
+    AddOutputFilterByType DEFLATE text/plain
+    AddOutputFilterByType DEFLATE text/xml
+</IfModule>
+
+# ============================================
+# Browser Caching
+# ============================================
+<IfModule mod_expires.c>
+    ExpiresActive On
+    
+    # Default expiration: 1 month
+    ExpiresDefault "access plus 1 month"
+    
+    # HTML - no cache (always fresh)
+    ExpiresByType text/html "access plus 0 seconds"
+    
+    # CSS - 1 year (versioned via build)
+    ExpiresByType text/css "access plus 1 year"
+    
+    # JavaScript - 1 year (versioned via build)
+    ExpiresByType application/javascript "access plus 1 year"
+    ExpiresByType text/javascript "access plus 1 year"
+    
+    # Images - 1 year
+    ExpiresByType image/jpeg "access plus 1 year"
+    ExpiresByType image/png "access plus 1 year"
+    ExpiresByType image/gif "access plus 1 year"
+    ExpiresByType image/svg+xml "access plus 1 year"
+    ExpiresByType image/webp "access plus 1 year"
+    ExpiresByType image/avif "access plus 1 year"
+    ExpiresByType image/x-icon "access plus 1 year"
+    
+    # Fonts - 1 year
+    ExpiresByType font/ttf "access plus 1 year"
+    ExpiresByType font/otf "access plus 1 year"
+    ExpiresByType font/woff "access plus 1 year"
+    ExpiresByType font/woff2 "access plus 1 year"
+    ExpiresByType application/font-woff "access plus 1 year"
+    ExpiresByType application/font-woff2 "access plus 1 year"
+    
+    # Manifest & data
+    ExpiresByType application/manifest+json "access plus 1 week"
+    ExpiresByType application/json "access plus 0 seconds"
+    ExpiresByType text/xml "access plus 0 seconds"
+</IfModule>
+
+# ============================================
+# Cache-Control Headers
+# ============================================
+<IfModule mod_headers.c>
+    # HTML - no cache
+    <FilesMatch "\.(html|htm)$">
+        Header set Cache-Control "no-cache, no-store, must-revalidate"
+        Header set Pragma "no-cache"
+        Header set Expires 0
+    </FilesMatch>
+    
+    # CSS & JS - long cache with immutable
+    <FilesMatch "\.(css|js)$">
+        Header set Cache-Control "public, max-age=31536000, immutable"
+    </FilesMatch>
+    
+    # Images - long cache
+    <FilesMatch "\.(ico|jpg|jpeg|png|gif|svg|webp|avif)$">
+        Header set Cache-Control "public, max-age=31536000"
+    </FilesMatch>
+    
+    # Fonts - long cache
+    <FilesMatch "\.(ttf|otf|woff|woff2|eot)$">
+        Header set Cache-Control "public, max-age=31536000"
+        Header set Access-Control-Allow-Origin "*"
+    </FilesMatch>
+</IfModule>
+
+# ============================================
+# MIME Types
+# ============================================
+<IfModule mod_mime.c>
+    # JavaScript
+    AddType application/javascript js mjs
+    
+    # JSON
+    AddType application/json json
+    
+    # Web fonts
+    AddType font/woff woff
+    AddType font/woff2 woff2
+    AddType font/ttf ttf
+    AddType font/otf otf
+    AddType application/vnd.ms-fontobject eot
+    
+    # SVG
+    AddType image/svg+xml svg svgz
+    AddEncoding gzip svgz
+    
+    # Modern image formats
+    AddType image/webp webp
+    AddType image/avif avif
+    
+    # Manifest
+    AddType application/manifest+json webmanifest
+</IfModule>
+
+# ============================================
+# Prevent access to sensitive files
+# ============================================
+<FilesMatch "(^\.htaccess|\.env|\.git|\.gitignore|package\.json|package-lock\.json|node_modules)">
+    <IfModule mod_authz_core.c>
+        Require all denied
+    </IfModule>
+    <IfModule !mod_authz_core.c>
+        Order allow,deny
+        Deny from all
+    </IfModule>
+</FilesMatch>
+
+# ============================================
+# Disable directory listing
+# ============================================
+Options -Indexes
+
+# ============================================
+# UTF-8 Encoding
+# ============================================
+AddDefaultCharset UTF-8
+<IfModule mod_mime.c>
+    AddCharset UTF-8 .html .css .js .json .xml .svg
+</IfModule>

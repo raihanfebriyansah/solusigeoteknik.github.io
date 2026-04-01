@@ -1,0 +1,38 @@
+# Robots.txt for Fortuna Argatech
+# https://argatech.com
+
+User-agent: *
+Allow: /
+
+# Block access to admin and system paths
+Disallow: /cgi-bin/
+Disallow: /tmp/
+Disallow: /admin/
+
+# Block search result pages (if any)
+Disallow: /*?*
+
+# Allow crawling of static assets
+Allow: /assets/
+Allow: /assets/images/
+Allow: /assets/css/
+Allow: /assets/js/
+
+# Crawl delay for polite crawling
+Crawl-delay: 1
+
+# Sitemap location
+Sitemap: https://argatech.com/sitemap.xml
+
+# Additional search engine specific rules
+User-agent: Googlebot
+Allow: /
+Crawl-delay: 0
+
+User-agent: Bingbot
+Allow: /
+Crawl-delay: 1
+
+User-agent: Yandex
+Allow: /
+Crawl-delay: 2
